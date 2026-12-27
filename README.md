@@ -10,14 +10,18 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.14.0-beta | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.14.0-beta.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
+| Android Auto+ | 3.1.1 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.1.1.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 
 To go back, choose an older version of the app in Homebrew: 3.1.0 and those before it are here too, with their [sources](sources).
 
-## What is new in 3.14.0-beta, and how to try it
+## What is new in 3.1.1, and how to try it
+
+Everything since 3.1.0. Each test build from here on is one higher: 3.1.2, 3.1.3 and so on. (3.1.1 takes the place of 3.14.0-beta.)
 
 | New | How to try it |
 |---|---|
+| A *Transparency* slider for the turn card on the driver display's map, 0 to 100 %. 20 % as it comes | Settings, with *Maps on the driver display* on |
+| Slovak, Czech, Polish, Hungarian, Turkish, Greek and Cyrillic letters in street names on that card | A route there |
 | Theme *Auto* goes dark in the evening, by the car's own day and night signal | Theme on *Auto*, after dark |
 | Two fingers turn and zoom the map | Google Maps, two fingers |
 | *Portrait* under Resolution: 720 x 1280, of which more fits the screen. Goes back by itself if the decoder refuses it | Settings, Resolution, *Portrait*, *Reconnect* |
