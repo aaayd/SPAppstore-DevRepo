@@ -10,9 +10,20 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.1.2 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.1.2.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
+| Android Auto+ | 3.2.1 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.2.1.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 
-To go back, choose an older version of the app in Homebrew: 3.1.1, 3.1.0 and those before it are here too, with their [sources](sources).
+To go back, choose an older version of the app in Homebrew: 3.1.2, 3.1.1, 3.1.0 and those before it are here too, with their [sources](sources).
+
+## What is new in 3.2.1, and how to try it
+
+| New | How to try it |
+|---|---|
+| Roundabouts on the driver display are drawn with the exit at its real angle, so every exit looks different, and the ring turns the right way for the country | A route through a roundabout, *Maps on the driver display* on |
+| The live map's light or dark follows the app's *Theme* setting (Auto = day and night as the car), like the main picture | Theme *Auto*, after dark, with the live map on |
+| A day/night change fades the live map through black instead of flashing the driver | Drive from day into evening with the live map on |
+| An advanced setting for how many pictures the phone sends ahead over a **cable** (1 to 12, 4 as it comes): fewer feels quicker to the touch when you drag, more is smoother | Settings, then *Advanced*. It takes hold when the phone next connects. Wi-Fi is left as it was |
+
+The roundabout direction (which way the ring turns) is worked out from the protocol but not yet confirmed in a car; tell me if a roundabout looks mirrored.
 
 ## What is new in 3.1.2, and how to try it
 
