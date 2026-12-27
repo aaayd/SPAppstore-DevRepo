@@ -6,17 +6,27 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.1.1",
-      "versionCode": 45,
+      "version": "3.1.2",
+      "versionCode": 46,
       "summary": "TEST BUILD, not yet tried in a car. Android Auto on the full screen, with a live map on the driver display. First turn off auto-launch of the car's own Android Auto.",
       "author": "aaayd",
-      "url": "packages/0x000000DA-3.1.1.zip",
-      "size": 842511,
-      "sha256": "a0d699e3284d57e2dfa23169b236c893c8d3218d9b0abd549440067090d7380b",
+      "url": "packages/0x000000DA-3.1.2.zip",
+      "size": 848634,
+      "sha256": "c9df78de4494ab375cd70c41a7ec5caade22727a49c19ffa29a0d88d54bf6ff6",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "3.1.1",
+          "versionCode": 45,
+          "url": "packages/0x000000DA-3.1.1.zip",
+          "size": 842511,
+          "sha256": "a0d699e3284d57e2dfa23169b236c893c8d3218d9b0abd549440067090d7380b",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "3.1.0",
           "versionCode": 31,

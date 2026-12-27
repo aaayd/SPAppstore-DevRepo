@@ -10,13 +10,28 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.1.1 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.1.1.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
+| Android Auto+ | 3.1.2 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.1.2.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 
-To go back, choose an older version of the app in Homebrew: 3.1.0 and those before it are here too, with their [sources](sources).
+To go back, choose an older version of the app in Homebrew: 3.1.1, 3.1.0 and those before it are here too, with their [sources](sources).
 
-## What is new in 3.1.1, and how to try it
+## What is new in 3.1.2, and how to try it
 
-Everything since 3.1.0. Each test build from here on is one higher: 3.1.2, 3.1.3 and so on. (3.1.1 takes the place of 3.14.0-beta.)
+From the pull requests of Salru13 (#17), kamilpiwko (#20) and AYastrebov (#13, #14).
+
+| New | How to try it |
+|---|---|
+| The live map keeps clear of more rows at its bottom, so that Waze's bar with the arrival time is not cut off | Waze with a route, *Maps on the driver display* on |
+| Only what has changed on the live map is written to the display, which takes less time | Drive with the map on. The log says how much: `of 100 points written` |
+| The live map does not close and open again at a dark picture, and stays when the car takes the display back now and then | A longer drive, also in the dark |
+| `live_map_dpi` (80 to 240, 140 as it comes): how large things are on the live map. `map_theme` (0 as the car, 1 light, 2 dark) | In `settings.txt`, in the folder `AAProdigy` on a USB stick; then connect the phone anew |
+| The hint under *Maps on the driver display* follows what the car's driver display is set to | Change the driver display application in the car, and look at the settings |
+| An 8-inch driver display, which shows no map, is not sent one | Only in a car with that display |
+| Safer inside: a broken message from the phone cannot write into other memory; the connection, sound, decoder and crash handler wait for each other properly | Plug the phone in and out a few times, change between Wi-Fi and cable, close and open the app |
+| On an IHU 3.0, the picture comes back after the reversing camera (this build is offered for the 3.2 only) | |
+
+## What was new in 3.1.1
+
+Everything since 3.1.0. Each test build is one higher than the last.
 
 | New | How to try it |
 |---|---|
