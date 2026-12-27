@@ -10,9 +10,17 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.2.1 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.2.1.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
+| Android Auto+ | 3.2.2 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.2.2.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 
-To go back, choose an older version of the app in Homebrew: 3.1.2, 3.1.1, 3.1.0 and those before it are here too, with their [sources](sources).
+To go back, choose an older version of the app in Homebrew: 3.2.1, 3.1.2, 3.1.1, 3.1.0 and those before it are here too, with their [sources](sources).
+
+## What is new in 3.2.2, and how to try it
+
+| New | How to try it |
+|---|---|
+| The roundabout on the driver display is drawn cleanly now - a plain ring, the way in from the bottom, and a crisp arrow leaving at the exit - instead of the earlier lumpy shape | A route through a roundabout, *Maps on the driver display* on |
+
+The exit angle came out right on a left-hand-traffic drive (the arrow leans the correct way). Tell me if a roundabout still looks wrong anywhere.
 
 ## What is new in 3.2.1, and how to try it
 
