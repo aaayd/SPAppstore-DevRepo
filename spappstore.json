@@ -128,15 +128,27 @@
     {
       "id": "0x000000DB",
       "name": "Player for Plex",
-      "version": "0.1.0-beta",
-      "versionCode": 1,
+      "version": "0.1.1-beta",
+      "versionCode": 2,
       "summary": "TEST BUILD, not yet tried in a car. Films, series and music from your own Plex server; you log in with your phone. Unofficial. Pictures only while the car stands still.",
       "author": "aaayd",
-      "url": "packages/0x000000DB-0.1.0-beta.zip",
-      "size": 519664,
-      "sha256": "af69ee860f0a0b729fe809d099860353188b8f2cc55449a7a6afebfddcc8644a",
+      "url": "packages/0x000000DB-0.1.1-beta.zip",
+      "size": 520620,
+      "sha256": "4346b85b94418cc3a76a25e03590fcc618ab74656f16f067f4fa3cd522cc2ebc",
       "ihu": [
         "3.2"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0-beta",
+          "versionCode": 1,
+          "url": "packages/0x000000DB-0.1.0-beta.zip",
+          "size": 519664,
+          "sha256": "af69ee860f0a0b729fe809d099860353188b8f2cc55449a7a6afebfddcc8644a",
+          "ihu": [
+            "3.2"
+          ]
+        }
       ]
     }
   ]

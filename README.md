@@ -11,11 +11,13 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
 | Android Auto+ | 3.2.3 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.2.3.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
-| Player for Plex | 0.1.0-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.0-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
+| Player for Plex | 0.1.1-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.1-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 
 To go back, choose an older version of Android Auto+ in Homebrew: 3.2.2, 3.2.1, 3.1.2, 3.1.1, 3.1.0 and those before it are here too, with their [sources](sources).
 
-## Player for Plex 0.1.0-beta, and how to try it
+## Player for Plex 0.1.1-beta, and how to try it
+
+New in 0.1.1: it goes online the way Homebrew and Weather do. It asks the unit anew when the unit has dropped its permission, gives the permission back when nothing is connected, and also tries the way that is known to work (port 443) when the server's own port is blocked. While the car is not online yet, the login goes on trying by itself.
 
 Films, series and music from your own Plex server. Unofficial: not made or endorsed by Plex. The server needs Remote Access, and the unit an internet connection that lets apps out, such as a phone's hotspot. A film uses about 0.8 GB an hour.
 
@@ -24,7 +26,7 @@ Never tried in a car. Try it parked, in this order; each step needs the one befo
 | Step | How to try it | Not known until then |
 |---|---|---|
 | Login | *Log in to Plex*, scan the code with your phone or type it at plex.tv/link | |
-| Server | The libraries appear by themselves | Whether the unit lets an app out to a server's port, which is seldom 443. If only the relay works, *Settings* says *by relay, slow* |
+| Server | The libraries appear by themselves | Whether the unit lets an app out to a server's port, which is seldom 443. If only the relay works, *Settings* says *by relay, slow*. Then set the public port to 443 in the server's *Remote Access* settings, and forward it in your router |
 | Music | An album; next, pause and the wheel's buttons; the driver display | |
 | Film | A film, with the car standing | Whether the unit's decoder shows its pictures smoothly and in order |
 | Picture and driving | **Pictures show only while the car stands still**, the sound goes on. If the app says that the car has not reported yet that it stands, they come after you have driven off and stopped again | Whether the car says so right at the start |
