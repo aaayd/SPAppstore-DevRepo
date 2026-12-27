@@ -10,11 +10,21 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.2.2 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.2.2.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
+| Android Auto+ | 3.2.3 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.2.3.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 
-To go back, choose an older version of the app in Homebrew: 3.2.1, 3.1.2, 3.1.1, 3.1.0 and those before it are here too, with their [sources](sources).
+To go back, choose an older version of the app in Homebrew: 3.2.2, 3.2.1, 3.1.2, 3.1.1, 3.1.0 and those before it are here too, with their [sources](sources).
 
-## What is new in 3.2.2, and how to try it
+## What is new in 3.2.3, and how to try it
+
+| New | How to try it |
+|---|---|
+| A roundabout's arrow points to its exit. In 3.2.2 every one pointed straight up: the phone gives most roundabouts with the number of the exit only, and the arrow needed an angle. Now it is taken from that number: the first exit a quarter of the way round, the second straight over, the third three quarters, later ones further round | A route with roundabouts and different exits, *Maps on the driver display* on |
+| Where the phone does give an angle, the arrow follows that | |
+| The arrow is no longer cut off at the edge of its picture | |
+
+With the number alone the arrow is an estimate, as if the exits lay evenly round the ring: on a roundabout with five or six exits it can be a little off. The words beside it give the number of the exit.
+
+## What was new in 3.2.2
 
 | New | How to try it |
 |---|---|
