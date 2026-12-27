@@ -33,6 +33,21 @@ Never tried in a car. Try it parked, in this order; each step needs the one befo
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
+## What is new in Android Auto+ 3.3.1, and how to try it
+
+Everything of 3.3.0, and steadier fingers:
+
+| New | How to try it |
+|---|---|
+| Two fingers are put right before the phone hears of them. The screen sometimes mixes the two up: it mirrors a twist, loses a finger and finds it again, or lets one jump while the other stands still. Each report is now laid against where the fingers were going | Google Maps: twist the map with two fingers, both ways, and pinch in and out. It should turn the way the fingers turn and not snap back or zoom wildly |
+| A finger lost for a moment in a drag does not end the drag | Drag the map slowly a long way |
+| Touches are timed the way the car's own Android Auto does (in nanoseconds; before in microseconds) | Flick a long list and the map: they should glide on as on the phone. If something feels worse than 3.3.0, set `touch_micros = 1` in `settings.txt` and say so |
+| Never more than two fingers are passed on; a third is mostly a palm | |
+
+After a two-finger gesture the log says what was put right: a line that begins `[touch] two fingers for`. Those lines from a drive show whether the screen does mix fingers up in this car, so send the log either way.
+
+Not tried in a car yet: on the PC only, with reports made up to be like the faults others saw on this screen.
+
 ## What is new in Android Auto+ 3.2.3, and how to try it
 
 | New | How to try it |
