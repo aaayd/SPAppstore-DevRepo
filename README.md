@@ -67,6 +67,38 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
+## What is new in Android Auto+ 3.8.1, and how to try it
+
+**A test of Android Auto without a cable, on top of 3.8.0.** It has not been in a car. Everything else is as in 3.8.0.
+
+This build has a second program, a service that the unit starts with the car. It does nothing until a phone is connected to the car's Bluetooth, and nothing at all after three starts in a row that did not end well.
+
+What it does: a phone that is paired with the car opens a service in the car's Bluetooth by itself. The car's hotspot is turned on, the app is opened, and the phone is told the hotspot's name and password. Then the phone joins and Android Auto starts.
+
+**It depends on the phone.** A phone wants the address of the hotspot's radio, and the car does not tell it to any program: the unit's software was read for it once more, and no answer of the car's modem has it. So the phone is told the hotspot in two ways, in turn: with a made-up address at 5 GHz, and with no address. Each works only where Google has turned on a switch for that phone. A phone that has neither does not connect this way; the cable and *Start head unit server* work as before.
+
+| Step | How to try it |
+|---|---|
+| Install | In Homebrew **remove** Android Auto+ first, **restart the unit**, then install 3.8.1. An update over a running service is rolled back. Removing wipes the app's settings |
+| Start | Restart the unit once more, so that it starts the service. Stay parked |
+| Pair | Remove the car in the phone's Bluetooth settings and pair it again, once. A phone paired before does not look for the new service. Leave the phone's Wi-Fi on, and no cable |
+| Wait | Up to three minutes. The hotspot comes on and the app opens by itself; the phone tries up to four times, about 40 seconds each |
+| If it does not connect | The app's first page says why. Then plug the cable in: that must work as ever |
+| Go back | Remove it, restart, and install 3.8.0 or 3.7.1 |
+
+The logs are `service.log` and `view.log` in `\HDD3\homebrew\logs\AAProdigy`. No name, password or address is in them. The lines that tell how far it came:
+
+| Line in `service.log` | Meaning |
+|---|---|
+| `[wireless] ready for a phone` | the service is in the car's Bluetooth |
+| `[phone] one has opened the service` | the phone has come. Without this line: pair it anew |
+| `[phone] it is told the hotspot, at 5 GHz, with a made-up address` / `with no address` | which of the two ways this try is |
+| `[phone] on the hotspot: 0` | it has joined. `-11`: it did not find it this way |
+| `[phone] it has found the hotspot by its name alone` / `with a made-up address` | the way that worked; it is the first from then on |
+| `[phone] it does not find the hotspot, neither with ...: given up for this drive` | the phone has neither switch |
+| `[phone] Android Auto runs` | all of it worked |
+| `... no connection of its has begun Android Auto in 45 s` | the phone joined, but the car's modem does not let it through to the unit |
+
 ## What is new in Android Auto+ 3.7.1, and how to try it
 
 - Music on the driver display switches on and off at once, with no question of a new connection.
