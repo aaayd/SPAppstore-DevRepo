@@ -67,6 +67,10 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
+## What is new in Android Auto+ 3.6.3, and how to try it
+
+The log now says how long a picture of the phone is on its way through the unit, step by step (`[lag] 300 pictures ...`), and, after a finger on a still picture, when the phone's next picture came and when it was on the screen (`[lag] a finger ...`). Nothing else is changed: use Android Auto for a few minutes, tap around on still screens, and send the log.
+
 ## What is new in Android Auto+ 3.6.2, and how to try it
 
 For a smoother picture with less delay, at every resolution. A picture of the phone is on the screen within 5 ms of its arrival (20 before, which let through fifty a second at best). OpenGL is given only the rows of a picture that are other than in the one before: a menu or a song that stands still costs next to nothing. A picture is passed over if a newer one is there already, so that the screen does not fall behind.
