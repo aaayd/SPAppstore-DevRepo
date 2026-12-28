@@ -12,16 +12,21 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 |---|---|---|---|---|
 | Android Auto+ | 3.2.3 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.2.3.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
-| Notify App | 0.1.0-beta | 3.2 | aaayd | [Source](sources/NotifyApp-0.1.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
+| Notify App | 0.2.0-beta | 3.2 | aaayd | [Source](sources/NotifyApp-0.2.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 
 To go back, choose an older version of Android Auto+ in Homebrew: 3.2.2, 3.2.1, 3.1.2, 3.1.1, 3.1.0 and those before it are here too, with their [sources](sources).
 
-## Notify App 0.1.0-beta, and how to try it
+## Notify App 0.2.0-beta, and how to try it
 
-Tries out the unit's own notifications, one tap for each kind. It has no service: nothing runs unless the app is open, and nothing starts with the car. The way to send them was read in the unit's software; **whether one appears is what this build is to find out.**
+Tries out the unit's own notifications, one tap for each kind. It has no service: nothing runs unless the app is open, and nothing starts with the car. They appear in a car with an IHU 3.2 (0.1.0).
+
+New in 0.2.0: **Progress** sends a banner with the percent icon and raises it by 10 % every 2 seconds, and **Update level** changes the last message. In 0.1.0 the level that a message is sent with did not show; the unit has a separate call for changing it, and **whether that one shows is what this build is to find out.** Duration counts only with *Hide trigger* 2.
+
+Icons, as seen in the car: 1 busy, 4 busy with a cross, 6 a percentage, *App's* the app's own picture. 2, 3 and 5 drew nothing.
 
 | Step | How to try it |
 |---|---|
+| Progress | Tap *Progress* and watch the notification centre. Then set *Icon* to 2, 3 or 5 and tap it again |
 | Each kind | Tap *Banner*, both *Centre only* and the four *Pop-up* buttons, one after the other. Look at the notification centre too |
 | Away from the app | *Wait before sending*, *15 s*, tap *Banner*, then go to the home screen, the radio or CarPlay |
 | Buttons | Tap *Pop-up, 3 buttons* and press one: the line under the app's name says which |
