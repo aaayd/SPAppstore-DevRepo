@@ -142,18 +142,29 @@
     {
       "id": "0x000000DC",
       "name": "Notify App",
-      "version": "0.2.0-beta",
-      "versionCode": 2,
-      "summary": "Tries out the unit's own notifications: banner, notification centre, pop-ups with up to three buttons, and a percentage that counts up. TEST BUILD.",
+      "version": "0.3.0-beta",
+      "versionCode": 3,
+      "summary": "Tries out the unit's own notifications: banner, notification centre, pop-ups with up to three buttons, and a progress. TEST BUILD.",
       "author": "aaayd",
-      "url": "packages/0x000000DC-0.2.0-beta.zip",
-      "size": 35429,
-      "sha256": "f18bbf1a657115367faa3962915e3c2da3a10a88d9efab5b679ae6676e088709",
+      "url": "packages/0x000000DC-0.3.0-beta.zip",
+      "size": 83482,
+      "sha256": "c280025791dde321315ac8bdce8363cce0f7b15072faa34e2e1e585b1210bd88",
       "ihu": [
         "3.0",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.2.0-beta",
+          "versionCode": 2,
+          "url": "packages/0x000000DC-0.2.0-beta.zip",
+          "size": 35429,
+          "sha256": "f18bbf1a657115367faa3962915e3c2da3a10a88d9efab5b679ae6676e088709",
+          "ihu": [
+            "3.0",
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.0-beta",
           "versionCode": 1,
