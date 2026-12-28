@@ -41,7 +41,19 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.4.1, and how to try it
+## What is new in Android Auto+ 3.4.2, and how to try it
+
+Roundabouts with Waze. In the drive of 28 December Waze told the app "exit 5" at a roundabout whose second exit of three was the one, and went on saying 5 for the turns after it, the arrival too. So the number Waze gives a car's turn display is not the exit. Waze's own picture on the screen was right, because Waze draws that itself.
+
+| New | How to try it |
+|---|---|
+| No arrow is made up from a roundabout's number any more, and the number is not written. A roundabout that comes with a number and no angle (Waze) is shown as a plain ring; one that comes with an angle (Google Maps) has its arrow and its exit as before | A route through roundabouts with Waze: a ring, the word *Roundabout*, no "exit 5" |
+| **Roundabouts: Drawn here / App's picture** on the Advanced screen. With *App's picture* the phone is asked for the navigation app's own picture of each turn, and a roundabout is shown with that on the driver display | Settings, *Advanced*, *App's picture*, then plug the phone in again. **Whether Waze sends its picture this way is not known yet**: this build is to find out |
+| The arrow of a roundabout stays clear of the edge of its picture: one straight up lost its tip | A roundabout with Google Maps, straight over |
+
+With *App's picture*, the log tells what came: `[aa] the navigation app's own picture of the turn: N bytes` for each, and the first few pictures themselves, as lines `[dim] png ...`. Send the log after a drive through a roundabout or two: with the pictures in hand the card on the live map can show them too. That card has the plain ring for now. If no such line is in the log, the phone sends no pictures in this way, and that is worth knowing as well.
+
+## What is new in 3.4.1, and how to try it
 
 | New | How to try it |
 |---|---|
