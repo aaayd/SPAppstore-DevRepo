@@ -39,7 +39,25 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.3.3, and how to try it
+## What is new in Android Auto+ 3.3.4, and how to try it
+
+For a driver display theme of one's own: the picture the phone draws for the driver display, in any size.
+
+| New | How to try it |
+|---|---|
+| *Live map picture: width* and *height* on the Advanced screen, 20 points at a time, from 200x200 up to 1920x1080 (or 1080x1920). *Auto* is the usual 640x480. Also `live_map_width` and `live_map_height` in `settings.txt`, to the point | Settings, *Advanced*, set both, then unplug the phone and plug it in again. The log says what was asked: `[session] the live map is asked for in` |
+| A phone sends only a few sizes: 800x480, 1280x720, 1920x1080 and the two upright ones. The size wanted is asked for as the middle of the smallest that holds it: 900x900 is the middle of 1920x1080, 1000x600 of 1280x720, 700x440 of 800x480 | |
+| *Live map area* (3.3.3) says what of that picture the theme covers. With a size of one's own, the numbers `live_map_edge_...` in the file are in points of that picture | |
+
+What it does not do yet, and what it costs:
+
+- **The unit still shows it on its plane of 640x480.** That is all the unit sends to the driver display today. A larger picture is fitted into it in its own shape, with black beside it, by the nearest point: 900x900 is shown as 480x480. So until the driver display's side takes more, a larger size gives another shape and another layout, not more detail.
+- **It is decoded on the processor**, beside the big picture. 800x480 is what has run in cars. 1280x720 is about two and a half times the work and 1920x1080 six times: expect the live map to stutter at the large ones, and try 1280x720 or less first. The log says how long each picture takes: `[map] last ... decoding`.
+- An IHU 3.0 keeps 640x480.
+
+On the PC a picture of 400x400 went through the whole program onto the display; the larger sizes only as far as what the phone is asked for.
+
+## What is new in 3.3.3, and how to try it
 
 For a driver display theme that shows more of the live map than the car's own.
 
