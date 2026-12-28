@@ -13,27 +13,27 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 | Android Auto+ | 3.2.3 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.2.3.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 | Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
-| Display Probe | 0.1.0-beta | 3.2 | aaayd | [Source](sources/DisplayProbe-0.1.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
+| Display Probe | 0.2.0-beta | 3.2 | aaayd | [Source](sources/DisplayProbe-0.2.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 
 To go back, choose an older version of Android Auto+ in Homebrew: 3.2.2, 3.2.1, 3.1.2, 3.1.1, 3.1.0 and those before it are here too, with their [sources](sources).
 
-## Display Probe 0.1.0-beta, and how to try it
+## Display Probe 0.2.0-beta, and how to try it
 
-Finds out how large a picture the unit can put on the 12.3-inch driver display, which part of it can be seen in each theme and view, and what the unit knows about themes. **It has not been in a car.** It changes no setting of the car, and nothing runs unless the app is open.
+A small proof of concept: shows pictures and a video on the 12.3-inch driver display, where the car's map is. 0.1.0 has shown its test pictures this way in one car; **this version and its video have not been in a car.** It changes no setting of the car, and nothing runs unless the app is open.
 
-Only parked, with a FAT32 USB stick in:
+Only parked:
 
 | Step | How to try it |
 |---|---|
 | Before | Close Android Auto+, and choose the map view on the driver display |
-| Test pictures | Wait for *Saved on the USB stick*, tap *Show test pictures* and take a photo of each of the three. They stand where the car's map is, 10 seconds each |
-| Themes and views | Choose the next theme or view in the car's settings, go back to the app and do it again |
-| Larger picture | *Try a larger picture* can only be tapped if the unit's video output is larger than the car's map. **Nobody has done this in a car.** If the driver display looks wrong afterwards, open the app again or restart the unit |
-| At the end | Wait 10 seconds. The folder `DisplayProbe` on the stick and the photos are what is needed |
+| Pictures | Tap *Grid*, *Colours* or *White*. Tap another one to change, or the same one again to take it off |
+| Video | Tap *Bad Apple*: 3:39, 30 pictures a second, no sound. Is it smooth? |
 
-The car's own map comes back at the end, at *Stop*, when you leave the app or drive off, and after a crash, at the latest when the app is opened again. If reading the display ends the app or the unit, the app leaves that part out next time.
+The car's own map comes back when the video ends, when you leave the app or drive off, and after a crash, at the latest when the app is opened again. *Full screen* takes the picture off too.
 
-The log is also at `\HDD3\homebrew\logs\DisplayProbe\view.log`.
+The log is at `\HDD3\homebrew\logs\DisplayProbe\view.log`. 0.1.0, which logged the display unit's registers and the themes, is still here: [source](sources/DisplayProbe-0.1.0-beta.zip).
+
+The Bad Apple!! video belongs to its makers and is not covered by the app's licence.
 
 ## Notify App 0.4.0-beta, and how to try it
 

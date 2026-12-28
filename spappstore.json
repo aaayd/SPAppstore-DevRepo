@@ -142,15 +142,27 @@
     {
       "id": "0x000000DD",
       "name": "Display Probe",
-      "version": "0.1.0-beta",
-      "versionCode": 1,
-      "summary": "Shows test pictures on the 12.3-inch driver display and logs how large its picture can be, and its themes. Only parked. TEST BUILD, not yet tried in a car.",
+      "version": "0.2.0-beta",
+      "versionCode": 2,
+      "summary": "Shows pictures and the Bad Apple video on the 12.3-inch driver display. Only parked. TEST BUILD, not yet tried in a car.",
       "author": "aaayd",
-      "url": "packages/0x000000DD-0.1.0-beta.zip",
-      "size": 53452,
-      "sha256": "f0ae49946c02979e0a75fdea9916c9b26803c645859843216c6a3bef1164e222",
+      "url": "packages/0x000000DD-0.2.0-beta.zip",
+      "size": 9017634,
+      "sha256": "a4dae7cadef3e58457f33f1a3f00c224b7a53bcee1407e925fa43c9426fc09f0",
       "ihu": [
         "3.2"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0-beta",
+          "versionCode": 1,
+          "url": "packages/0x000000DD-0.1.0-beta.zip",
+          "size": 53452,
+          "sha256": "f0ae49946c02979e0a75fdea9916c9b26803c645859843216c6a3bef1164e222",
+          "ihu": [
+            "3.2"
+          ]
+        }
       ]
     },
     {
