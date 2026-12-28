@@ -39,7 +39,18 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.3.2, and how to try it
+## What is new in Android Auto+ 3.3.3, and how to try it
+
+For a driver display theme that shows more of the live map than the car's own.
+
+| New | How to try it |
+|---|---|
+| *Live map area* on the Advanced screen: **Standard** (the car's own theme, with the gauges over both sides), **Larger**, or **Full**. It is told to the phone when it connects, and the phone spreads its map, its signs and Waze's bar over that area | Settings, *Advanced*, pick one, then unplug the phone and plug it in again. With the car's own theme, Larger and Full put things under the gauges: that is as it should be, they are for another theme |
+| Exact numbers in `settings.txt`, in points of the plane of 640x480: `live_map_edge_sides`, `live_map_edge_top`, `live_map_edge_bottom` (-1 = by the choice above). Picking a choice on the screen puts them back to -1 | `live_map_edge_sides = 20` and so on, for a theme whose opening has been measured |
+
+What this is and is not: the picture for the driver display stays 640x480, the size of the plane the unit has for it. The setting changes what the phone is told is free on it. Standard is 80 at each side, 44 above, 72 below; Larger is half of that until a theme has been measured; Full is nothing covered. Our own turn card keeps its place at the top in all three. The log says what was told: `[session] the live map: the phone is told that`.
+
+## What is new in 3.3.2, and how to try it
 
 | New | How to try it |
 |---|---|
