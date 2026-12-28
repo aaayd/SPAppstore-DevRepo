@@ -41,7 +41,13 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.4.5, and how to try it
+## What is new in Android Auto+ 3.4.6, and how to try it
+
+In 3.4.5 a change of *Theme* ended the connection: the phone was asked for the other theme in the moment its picture started again, and said nothing more. Now it is asked three seconds into a running picture. Should the phone end the connection over that as well, the app notes it (`ui_theme = 1` in `settings.txt`) and from then on tells the theme only as the phone connects.
+
+To try it: *Settings*, *Theme*, *Dark*, back to Android Auto, and wait five seconds. Either the bars turn dark without a break, or the connection ends once more and never again for this reason. The log tells which.
+
+## What was new in 3.4.5
 
 By day Android Auto drew its map light but its own bars and menus dark, with *Theme* on *Auto* and on *Light*: the phone takes day and night for the map only. It is now told a theme for its bars as well, light by day and dark by night, at the start and again when day turns to night.
 
