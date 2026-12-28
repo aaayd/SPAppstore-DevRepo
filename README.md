@@ -39,7 +39,15 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.3.4, and how to try it
+## What is new in Android Auto+ 3.3.5, and how to try it
+
+| New | How to try it |
+|---|---|
+| The live map's picture to the point: any width and height, odd ones too, such as 900x909. In 3.3.4 an odd number lost a point and the screen went in twenties only | Settings, *Advanced*: beside −20 and +20 there are −1 and +1. The log says `[session] the live map is asked for in 900x909` |
+
+All else as in 3.3.4, below: the unit still shows it on its plane of 640x480, and the large sizes are much work.
+
+## What is new in 3.3.4, and how to try it
 
 For a driver display theme of one's own: the picture the phone draws for the driver display, in any size.
 
