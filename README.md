@@ -67,7 +67,11 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.4.10, and how to try it
+## What is new in Android Auto+ 3.5.0
+
+The release on the main channel. As it comes, *Turn by turn* is *App's*, *Roundabouts* is *App's picture* and the *Live map* is *Standard*: set once on a unit that has its settings from before, and to be changed on the *Advanced* screen as ever. The trial of 3.4.10 is taken out again: the car and the unit are named to the phone as before.
+
+## What was new in 3.4.10
 
 A trial for the bars that stay dark by day. The car's own Android Auto sends day and night as this app does, and no theme; what it does differently is how it names itself. This build names the car and the head unit the same way (*Volvo Cars*, *Mitsubishi Electric Corp.*, *SPA Plus*, *519A*, read in the car's program). The phone may take it for a car it has not seen and ask its first questions again. `car_identity = 0` in `settings.txt` goes back.
 
