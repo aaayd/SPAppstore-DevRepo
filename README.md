@@ -39,7 +39,20 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.3.6, and how to try it
+## What is new in Android Auto+ 3.3.7, and how to try it
+
+The Advanced screen made plain. This replaces what 3.3.3 to 3.3.6 had there.
+
+| New | How to try it |
+|---|---|
+| **Live map: Standard or Full.** Standard is the car's own driver display. Full is for a driver display with a larger opening for the map | Settings, *Advanced* |
+| With Full: **two fields, width and height**, typed with the keys below them. Tap a field, type the size of the opening, such as 2400 and 700 | Used when the phone next connects. The log says `[session] the live map is asked for in` |
+
+With Full and a size, the phone draws its map in that shape and it is put over all of the 640x480 the unit sends, for a driver display that stretches it over its opening. With a field empty, Full is 640x480 with nothing counted as covered. More than a phone sends is asked for smaller in the same shape.
+
+In `settings.txt` as before: `live_map_area` (0 Standard, 2 Full), `live_map_width`, `live_map_height`, and `live_map_fill = 0` to keep the picture's shape on the plane instead.
+
+## What is new in 3.3.6, and how to try it
 
 For a driver display with an opening for the map of another shape, such as 2400x700.
 
