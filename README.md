@@ -67,6 +67,13 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
+## What is new in Android Auto+ 3.7.0, and how to try it
+
+- **Advanced → Position: Phone / Car.** With Car, the phone is offered the position from the car's own GPS (IHU 3.2). Phone is how it comes.
+- Settings has a page for each display; on the driver display the map, the song, both or neither.
+- Day or night stays as the car last told it while its signal is not known (tunnels).
+- And the delay measurement of 3.6.3 (`[lag]` lines in the log).
+
 ## What is new in Android Auto+ 3.6.3, and how to try it
 
 The log now says how long a picture of the phone is on its way through the unit, step by step (`[lag] 300 pictures ...`), and, after a finger on a still picture, when the phone's next picture came and when it was on the screen (`[lag] a finger ...`). Nothing else is changed: use Android Auto for a few minutes, tap around on still screens, and send the log.
