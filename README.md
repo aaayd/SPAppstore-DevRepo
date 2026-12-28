@@ -67,6 +67,12 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
+## What is new in Android Auto+ 3.7.1, and how to try it
+
+- Music on the driver display switches on and off at once, with no question of a new connection.
+- Transparency is shown only with Turn by turn: Ours.
+- Whoever still has the 720p picture as it came gets the upright one (720x1280), once; any other choice stays. Not on an IHU 3.0.
+
 ## What is new in Android Auto+ 3.7.0, and how to try it
 
 - **Advanced → Position: Phone / Car.** With Car, the phone is offered the position from the car's own GPS (IHU 3.2). Phone is how it comes.
