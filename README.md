@@ -33,7 +33,15 @@ Never tried in a car. Try it parked, in this order; each step needs the one befo
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.3.1, and how to try it
+## What is new in Android Auto+ 3.3.2, and how to try it
+
+| New | How to try it |
+|---|---|
+| The phone no longer thinks the car is driving while it stands. The car tells the app only when that changes, and the app took it for driving until told: started in a standing car, it stayed so until the first drive and stop. Now the car counts as standing until it says that it drives | Start the car, connect, and before moving off open the keyboard in Maps or scroll a long list in Spotify: nothing should be locked. Drive off: it locks. Stop: it unlocks |
+
+The log says `[car] speed level 3, the driver is restricted` when the car reports driving and `speed level 1, the driver is free` when it stands.
+
+## What is new in 3.3.1, and how to try it
 
 Everything of 3.3.0, and steadier fingers:
 
