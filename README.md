@@ -1,6 +1,6 @@
 # SPAppstore dev
 
-Test builds of [Android Auto+](https://github.com/aaayd/SensusAndroidAutoPlus) and Player for Plex, for [Homebrew](https://github.com/aaayd/SPAppstore), the app installer for Volvo Sensus head units.
+Test builds of [Android Auto+](https://github.com/aaayd/SensusAndroidAutoPlus), Player for Plex and Notify App, for [Homebrew](https://github.com/aaayd/SPAppstore), the app installer for Volvo Sensus head units.
 Released versions are in [SPAppstore-Repo](https://github.com/aaayd/SPAppstore-Repo), which Homebrew starts with.
 
 > [!CAUTION]
@@ -12,8 +12,24 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 |---|---|---|---|---|
 | Android Auto+ | 3.2.3 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.2.3.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
+| Notify App | 0.1.0-beta | 3.2 | aaayd | [Source](sources/NotifyApp-0.1.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 
 To go back, choose an older version of Android Auto+ in Homebrew: 3.2.2, 3.2.1, 3.1.2, 3.1.1, 3.1.0 and those before it are here too, with their [sources](sources).
+
+## Notify App 0.1.0-beta, and how to try it
+
+Tries out the unit's own notifications, one tap for each kind. It has no service: nothing runs unless the app is open, and nothing starts with the car. The way to send them was read in the unit's software; **whether one appears is what this build is to find out.**
+
+| Step | How to try it |
+|---|---|
+| Each kind | Tap *Banner*, both *Centre only* and the four *Pop-up* buttons, one after the other. Look at the notification centre too |
+| Away from the app | *Wait before sending*, *15 s*, tap *Banner*, then go to the home screen, the radio or CarPlay |
+| Buttons | Tap *Pop-up, 3 buttons* and press one: the line under the app's name says which |
+| Settings | Change **one** at a time, *Duration* first, and send the same kind again |
+
+*Take back* removes the last message, or stops one that is waiting. A pop-up without buttons is taken back after 30 seconds, in case the unit leaves it there.
+
+The log is at `\HDD3\homebrew\logs\NotifyApp\view.log`, and as `NotifyApp-view.log` on a USB stick that is plugged in while the app is open. Each message is in it with its settings: `[notify] message 3: method=0 ...`.
 
 ## Player for Plex 0.1.3-beta, and how to try it
 

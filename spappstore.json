@@ -140,6 +140,20 @@
       ]
     },
     {
+      "id": "0x000000DC",
+      "name": "Notify App",
+      "version": "0.1.0-beta",
+      "versionCode": 1,
+      "summary": "Tries out the unit's own notifications: banner, notification centre, and pop-ups with up to three buttons. TEST BUILD, not yet tried in a car.",
+      "author": "aaayd",
+      "url": "packages/0x000000DC-0.1.0-beta.zip",
+      "size": 34656,
+      "sha256": "7d64f2dd34391e8cb2f08a6c9d993ac599d9279bc2b847204119c181d15a4817",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
       "id": "0x000000DB",
       "name": "Player for Plex",
       "version": "0.1.3-beta",
