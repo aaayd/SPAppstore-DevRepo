@@ -67,7 +67,17 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.5.0
+## What is new in Android Auto+ 3.6.0
+
+Three contributions, on the main channel too. None of the three has been in a car in this form.
+
+| New | How to try it |
+|---|---|
+| **The song with its cover below the live map** (by Salru13), off as it comes | *Settings*, *Music*, with the live map on; then plug the phone in again and play a song |
+| **Japanese street names and song titles in their own letters** (by donaldchi) | A route or a song with a Japanese name, with *Turn by turn: Ours* for the street |
+| **Arabic, Hebrew, Thai, Korean, Chinese and other writing**, drawn by the unit itself (by Salru13). Should the app end while the unit draws such a line, it is not tried again and the line is question marks as before | The same, in such writing. The log has `[words]` lines |
+
+## What was new in 3.5.0
 
 The release on the main channel. As it comes, *Turn by turn* is *App's*, *Roundabouts* is *App's picture* and the *Live map* is *Standard*: set once on a unit that has its settings from before, and to be changed on the *Advanced* screen as ever. The trial of 3.4.10 is taken out again: the car and the unit are named to the phone as before.
 
