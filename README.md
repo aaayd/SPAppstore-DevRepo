@@ -41,7 +41,11 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.4.3, and how to try it
+## What is new in Android Auto+ 3.4.4
+
+The *Voice volume* on the Advanced screen is 175% as it comes, no longer 100%. A unit that has saved its settings with 3.4.1 to 3.4.3 keeps the 100% it saved: move the slider there.
+
+## What is new in 3.4.3, and how to try it
 
 | New | How to try it |
 |---|---|
