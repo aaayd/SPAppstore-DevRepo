@@ -67,7 +67,13 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.6.1
+## What is new in Android Auto+ 3.6.2, and how to try it
+
+For a smoother picture with less delay, at every resolution. A picture of the phone is on the screen within 5 ms of its arrival (20 before, which let through fifty a second at best). OpenGL is given only the rows of a picture that are other than in the one before: a menu or a song that stands still costs next to nothing. A picture is passed over if a newer one is there already, so that the screen does not fall behind.
+
+To try it: *Settings*, 60 pictures a second, with 720 and with *Upright*; then 1080. A moving map at 1080 still asks more of the unit than it has. The log tells: `[video] taking a picture over ... passed over`, `[screen] ... of 100 rows had to be given`, and the `[stats]` lines with how many pictures came and were drawn.
+
+## What was new in 3.6.1
 
 Fixes from the audit in issue #32 of the app's repository (by kamilpiwko), nothing new to see. A phone can no longer make the app write past the end of a name, get its own data sent back unencrypted during the handshake, or have 10 MB kept for a message it only announces. A live map that cannot be drawn is taken off the driver display instead of staying as a still picture. A stream of sound starts with what it should have in hand. Smaller things: the day and night fade, an IHU 3.0's display registers after a run that died, the Wi-Fi writer, the log (a turn's picture is no longer written into it whole).
 
