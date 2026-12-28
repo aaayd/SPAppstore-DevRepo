@@ -41,7 +41,25 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.3.9, and how to try it
+## What is new in Android Auto+ 3.4.0, and how to try it
+
+**Voice on its own volume**: a setting, off as it comes. IHU 3.2 only. **Not yet heard in any car.**
+
+| New | How to try it |
+|---|---|
+| Directions and the assistant are played on the car's own source for spoken directions instead of inside the music. The car has a volume of its own for that source: the dial should set the voice while it speaks, and the music otherwise | Settings, *Advanced*, *Voice on its own volume*: *On*. Play music, start a route, and turn the dial while a direction is spoken; then again while only music plays. Ask the assistant something too |
+| Whenever the car refuses the source or does not answer within 0.8 s, that prompt is mixed into the music as before, and the car is not asked again for half a minute | A phone call is one case |
+| While the phone listens (the assistant's microphone), speech stays in the mix, so that the microphone keeps its way | |
+
+What to look for in the log, lines with `[guide]` and `[sound] the car's source for directions`:
+
+- `[guide] the car's own source for directions can be asked for`: the way into the car's programs is up. If it says `is not used`, the line before says why.
+- `is ours after N ms: speech is played there`: the car gave it. **Was the voice heard, and did the dial set it alone?** That is the question of this build.
+- `refused` or `no answer in 800 ms`: mixed as before.
+
+It is done as another Android Auto for these units does it, which found on a car that the car's "second output" (what this app asks for while the radio plays) is given and then heard nowhere, and that the source asked for from the HMI manager is the one that plays. This needs an end of the app in the car's internal messaging library, made in memory of the app: so the library is checked to be exactly the one of an IHU 3.2 first, and a run that ends while it starts is not followed by another try until the setting is chosen anew. If the app closes when the setting is put on: send the log, and it stays off by itself.
+
+## What is new in 3.3.9, and how to try it
 
 | New | How to try it |
 |---|---|
