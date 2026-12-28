@@ -41,9 +41,18 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.4.0, and how to try it
+## What is new in Android Auto+ 3.4.1, and how to try it
 
-**Voice on its own volume**: a setting, off as it comes. IHU 3.2 only. **Not yet heard in any car.**
+| New | How to try it |
+|---|---|
+| **Voice volume**, a slider on the Advanced screen: how loud directions and the assistant are beside the music, from 50% to 300% of how the phone sends them. They come softer than music does | Settings, *Advanced*. It holds at once: ask the assistant something, slide, ask again. Every unit |
+| The switch of 3.4.0 is called **Voice channel**: *With music* or *Car's own*. Its name was cut off | |
+
+At 300% loud speech is cut off at the top and can sound rough: go as far as it sounds good.
+
+## What is new in 3.4.0, and how to try it
+
+**Voice on its own volume** (from 3.4.1: *Voice channel*, *Car's own*): a setting, off as it comes. IHU 3.2 only. **Not yet heard in any car.**
 
 | New | How to try it |
 |---|---|
