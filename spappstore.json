@@ -6,17 +6,27 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.3.8",
-      "versionCode": 59,
+      "version": "3.3.9",
+      "versionCode": 60,
       "summary": "TEST BUILD, not yet tried in a car. Android Auto on the full screen, with a live map on the driver display. First turn off auto-launch of the car's own Android Auto.",
       "author": "aaayd",
-      "url": "packages/0x000000DA-3.3.8.zip",
-      "size": 861756,
-      "sha256": "6d2824869fd5ddf1d60fb28df9b985faf83ec307b944e4815d132c117bb0ff94",
+      "url": "packages/0x000000DA-3.3.9.zip",
+      "size": 861919,
+      "sha256": "064529b436b321be64a6dea37cb4d92e43221b453c7a49e90b2f1ca236ef7f8f",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "3.3.8",
+          "versionCode": 59,
+          "url": "packages/0x000000DA-3.3.8.zip",
+          "size": 861756,
+          "sha256": "6d2824869fd5ddf1d60fb28df9b985faf83ec307b944e4815d132c117bb0ff94",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "3.3.7",
           "versionCode": 58,
@@ -126,33 +136,33 @@
           "ihu": [
             "3.2"
           ]
-        },
-        {
-          "version": "3.1.1",
-          "versionCode": 45,
-          "url": "packages/0x000000DA-3.1.1.zip",
-          "size": 842511,
-          "sha256": "a0d699e3284d57e2dfa23169b236c893c8d3218d9b0abd549440067090d7380b",
-          "ihu": [
-            "3.2"
-          ]
         }
       ]
     },
     {
       "id": "0x000000DB",
       "name": "Player for Plex",
-      "version": "0.1.2-beta",
-      "versionCode": 3,
-      "summary": "TEST BUILD, not yet tried in a car. Films, series and music from your own Plex server; you log in with your phone. Unofficial.",
+      "version": "0.1.3-beta",
+      "versionCode": 4,
+      "summary": "Unofficial Plex client, not made or endorsed by Plex. Films, series and music from your own Plex server; you log in with your phone. TEST BUILD, not yet tried in a car.",
       "author": "aaayd",
-      "url": "packages/0x000000DB-0.1.2-beta.zip",
-      "size": 826387,
-      "sha256": "f00724071f825f01643c15be398874dcb79df06273007c1969bfd13524b52a46",
+      "url": "packages/0x000000DB-0.1.3-beta.zip",
+      "size": 820106,
+      "sha256": "660ca0dda456378ceee4df7c7a71c48e21db9851047638660026eeef84365f6a",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.1.2-beta",
+          "versionCode": 3,
+          "url": "packages/0x000000DB-0.1.2-beta.zip",
+          "size": 826387,
+          "sha256": "f00724071f825f01643c15be398874dcb79df06273007c1969bfd13524b52a46",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.1-beta",
           "versionCode": 2,

@@ -11,11 +11,13 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
 | Android Auto+ | 3.2.3 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.2.3.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
-| Player for Plex | 0.1.2-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.2-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
+| Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 
 To go back, choose an older version of Android Auto+ in Homebrew: 3.2.2, 3.2.1, 3.1.2, 3.1.1, 3.1.0 and those before it are here too, with their [sources](sources).
 
-## Player for Plex 0.1.2-beta, and how to try it
+## Player for Plex 0.1.3-beta, and how to try it
+
+New in 0.1.3: Plex's icon, and the app calls itself what it is, an unofficial Plex client. Nothing else has changed.
 
 New in 0.1.2:
 
@@ -25,7 +27,7 @@ New in 0.1.2:
 
 New in 0.1.1: it goes online the way Homebrew and Weather do. It asks the unit anew when the unit has dropped its permission, gives the permission back when nothing is connected, and also tries the way that is known to work (port 443) when the server's own port is blocked. While the car is not online yet, the login goes on trying by itself.
 
-Films, series and music from your own Plex server. Unofficial: not made or endorsed by Plex. The server needs Remote Access, and the unit an internet connection that lets apps out, such as a phone's hotspot. A film uses about 0.8 GB an hour.
+**Unofficial Plex client**: films, series and music from your own Plex server. Not made or endorsed by Plex; Plex and its icon are trademarks of Plex, Inc. The server needs Remote Access, and the unit an internet connection that lets apps out, such as a phone's hotspot. A film uses about 0.8 GB an hour.
 
 Its films have not been seen in a car yet. Try it parked, in this order; each step needs the one before:
 
@@ -39,7 +41,13 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.3.8, and how to try it
+## What is new in Android Auto+ 3.3.9, and how to try it
+
+| New | How to try it |
+|---|---|
+| The resolution for *Custom* is typed into two fields, width and height, with the × between them: no × to type | Settings, *Advanced*, *Custom*, tap *Resolution*: type the width, tap the other field (or *Next*), type the height, *Save* |
+
+## What is new in 3.3.8, and how to try it
 
 | New | How to try it |
 |---|---|

@@ -5,6 +5,7 @@ This app is under the GNU General Public License 3.0 (`LICENSE`), because parts 
 | Part | By | Licence |
 |---|---|---|
 | Films, series and music (fetched while running, not in the package) | your own Plex Media Server and plex.tv. This app is not made or endorsed by Plex; Plex is a trademark of Plex, Inc. | its terms of service |
+| the app's icon (`assets/`, `tools/plex-icon.png`) | Plex, Inc., from plex.tv; its trademark, used to say which service this unofficial app is for | not under the GPL or any free licence; all rights with Plex |
 | `third_party/ffmpeg/` | the H.264 decoder of [FFmpeg](https://ffmpeg.org) 7.1.6, unmodified files; built into the program with the small stand-ins in `h264/` | LGPL 2.1 or later, `licenses/ffmpeg-lgpl-2.1.txt` |
 | `core/media/aac_tables.h` | the tables of [FFmpeg](https://ffmpeg.org)'s AAC decoder | LGPL 2.1 or later, `licenses/ffmpeg-lgpl-2.1.txt` |
 | `third_party/stb/` | [stb_image](https://github.com/nothings/stb) by Sean Barrett | MIT or public domain, `licenses/stb.txt` |
