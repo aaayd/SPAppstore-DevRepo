@@ -57,7 +57,11 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.4.7
+## What is new in Android Auto+ 3.4.8
+
+Seen in a car with 3.4.7: asked for another theme three seconds into a running picture, the phone said nothing more, as it did in 3.4.5. So the phone is told the theme for its bars as it connects and not again (`bars_theme = 1`, as it comes now). A change of *Theme*, or dusk, changes the map at once and the bars when the phone connects the next time.
+
+## What was new in 3.4.7
 
 On a unit that had run 3.4.5, 3.4.6 never asked the phone for the other theme: 3.4.5 had saved `ui_theme = 1`, which in 3.4.6 meant "only as the phone connects". The setting is now called `bars_theme` (2 as it comes), and the old line is dropped. Try it as written for 3.4.6 below.
 
