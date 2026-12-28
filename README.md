@@ -41,7 +41,13 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.4.4
+## What is new in Android Auto+ 3.4.5, and how to try it
+
+By day Android Auto drew its map light but its own bars and menus dark, with *Theme* on *Auto* and on *Light*: the phone takes day and night for the map only. It is now told a theme for its bars as well, light by day and dark by night, at the start and again when day turns to night.
+
+To try it: connect by day and look at the bars; then *Settings*, *Theme*, *Dark* and back to *Light*: the bars should follow without plugging in again. The log has a line `[aa] the phone is asked to draw its bars dark` (or `light`) for each change. `ui_theme = 0` in `settings.txt` turns it off.
+
+## What is new in 3.4.4
 
 The *Voice volume* on the Advanced screen is 175% as it comes, no longer 100%. A unit that has saved its settings with 3.4.1 to 3.4.3 keeps the 100% it saved: move the slider there.
 

@@ -6,17 +6,27 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.4.4",
-      "versionCode": 65,
+      "version": "3.4.5",
+      "versionCode": 66,
       "summary": "TEST BUILD, not yet tried in a car. Android Auto on the full screen, with a live map on the driver display. First turn off auto-launch of the car's own Android Auto.",
       "author": "aaayd",
-      "url": "packages/0x000000DA-3.4.4.zip",
-      "size": 867385,
-      "sha256": "24ae0471f3089c63d856aa423133c7d51a0d70405757bd1ff4e2d4b129b167fb",
+      "url": "packages/0x000000DA-3.4.5.zip",
+      "size": 867623,
+      "sha256": "683b494c948603827e419008d500d3805bb40cfeb7eaebf687828a3536404aea",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "3.4.4",
+          "versionCode": 65,
+          "url": "packages/0x000000DA-3.4.4.zip",
+          "size": 867385,
+          "sha256": "24ae0471f3089c63d856aa423133c7d51a0d70405757bd1ff4e2d4b129b167fb",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "3.4.3",
           "versionCode": 64,
@@ -123,16 +133,6 @@
           "url": "packages/0x000000DA-3.3.3.zip",
           "size": 858244,
           "sha256": "b06e9cf504aacb2d61846ccaa1dc79327dd043905c5bbcfe7510029419fd3dee",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "3.3.2",
-          "versionCode": 53,
-          "url": "packages/0x000000DA-3.3.2.zip",
-          "size": 857767,
-          "sha256": "511f8f1550c3deabf0a17f4c331fbbfef89f6253022be85191207e7d6f422fec",
           "ihu": [
             "3.2"
           ]
