@@ -39,7 +39,18 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.3.5, and how to try it
+## What is new in Android Auto+ 3.3.6, and how to try it
+
+For a driver display with an opening for the map of another shape, such as 2400x700.
+
+| New | How to try it |
+|---|---|
+| *Live map picture: on the display* on the Advanced screen: **Keep shape** (as 3.3.5: the picture in its own shape on the plane, black beside it) or **Fill** (the picture over all of the plane, squeezed if need be) | Settings, *Advanced*. *Fill* is for a driver display that stretches the plane over its opening: the picture then comes out in its right shape there |
+| Width and height take the size of the opening itself, up to 3840. More than a phone sends is asked for in the same shape, a half or a third of it: 2400x700 is asked for as 1200x350, the middle of 1280x720 | Width 2400, height 700, *Fill*, then plug the phone in again. The log says `1/2 of it is asked for` and `shown as 640x480 on the plane` |
+
+How a wide opening is filled, and what limits it: the phone draws its map in the shape of the opening (2400x700 is 24 to 7). The unit sends the driver display a plane of 640x480 and no more. With *Fill* the wide picture is squeezed onto all of that plane, and a driver display that stretches the plane over its 2400x700 shows it wide again, edge to edge. What arrives is 640 points across, however large the opening: sharper needs a larger plane from the unit, which is not built. With the car's own driver display *Fill* looks squeezed: that is as it should be.
+
+## What is new in 3.3.5, and how to try it
 
 | New | How to try it |
 |---|---|
