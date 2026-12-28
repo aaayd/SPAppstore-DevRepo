@@ -140,6 +140,20 @@
       ]
     },
     {
+      "id": "0x000000DD",
+      "name": "Display Probe",
+      "version": "0.1.0-beta",
+      "versionCode": 1,
+      "summary": "Shows test pictures on the 12.3-inch driver display and logs how large its picture can be, and its themes. Only parked. TEST BUILD, not yet tried in a car.",
+      "author": "aaayd",
+      "url": "packages/0x000000DD-0.1.0-beta.zip",
+      "size": 53452,
+      "sha256": "f0ae49946c02979e0a75fdea9916c9b26803c645859843216c6a3bef1164e222",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
       "id": "0x000000DC",
       "name": "Notify App",
       "version": "0.4.0-beta",
