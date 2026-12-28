@@ -12,22 +12,27 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 |---|---|---|---|---|
 | Android Auto+ | 3.2.3 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.2.3.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
-| Notify App | 0.3.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.3.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
+| Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 
 To go back, choose an older version of Android Auto+ in Homebrew: 3.2.2, 3.2.1, 3.1.2, 3.1.1, 3.1.0 and those before it are here too, with their [sources](sources).
 
-## Notify App 0.3.0-beta, and how to try it
+## Notify App 0.4.0-beta, and how to try it
 
 Tries out the unit's own notifications, one tap for each kind. It has no service: nothing runs unless the app is open, and nothing starts with the car. They appear in a car with an IHU 3.2 (0.1.0). On an IHU 3.0 it has not been in a car yet: everything it uses was found in the 3.0's software, with the same code behind the notifications.
 
-New in 0.3.0: a progress of the app's own. The unit's percentage always says 0, in the car with 0.1.0 and 0.2.0: its software takes the level from the app, but nothing found in it hands the level on to the screen. So *Indicator level* and *Update level* are gone. **Progress** now sends the message again every 2 seconds, under the same number, with a new picture (a ring that fills) and a new text (*10 %*, *20 %*). **Whether the unit swaps it quietly is what this build is to find out.** *Duration* counts only with *Hide trigger* 2.
+New in 0.4.0:
+
+- **One *Centre only* button** instead of two.
+- **One *Progress* button.** In the car the progress of 0.3.0 worked, but each step popped up as a new notification. Now it counts from 0 to 90 % in the notification centre without a banner. Then that message is taken back, and 100 % comes as one banner. **Whether the steps stay quiet is what this build is to find out.**
+
+*Presentation*, as seen in the car: with 2 and 3 the message can be opened up in the notification centre; 4 comes as a banner but is empty in the notification centre. The unit's own percentage always says 0, so the progress uses the app's own pictures and text. *Duration* counts only with *Hide trigger* 2. The unit keeps the kind that it saw first for a message number, so do not change the kind while *Message number* is on *Same*.
 
 Icons, as seen in the car: 1 busy, 4 busy with a cross, 6 a percentage that stays at 0, *App's* the app's own picture. 2, 3 and 5 drew nothing.
 
 | Step | How to try it |
 |---|---|
-| Progress | Tap *Progress, centre only* and watch the notification centre for 20 seconds: does one entry count up, or do more appear? Then *Progress, banner*: does the banner come back at every step? |
-| Each kind | Tap *Banner*, both *Centre only* and the four *Pop-up* buttons, one after the other. Look at the notification centre too |
+| Progress | Tap *Progress* and open the notification centre: one entry should count up, with no banner until 100 % |
+| Each kind | Tap *Banner*, *Centre only* and the four *Pop-up* buttons, one after the other. Look at the notification centre too |
 | Away from the app | *Wait before sending*, *15 s*, tap *Banner*, then go to the home screen, the radio or CarPlay |
 | Buttons | Tap *Pop-up, 3 buttons* and press one: the line under the app's name says which |
 | Settings | Change **one** at a time, *Duration* first, and send the same kind again |
