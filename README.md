@@ -41,9 +41,13 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.4.6, and how to try it
+## What is new in Android Auto+ 3.4.7
 
-In 3.4.5 a change of *Theme* ended the connection: the phone was asked for the other theme in the moment its picture started again, and said nothing more. Now it is asked three seconds into a running picture. Should the phone end the connection over that as well, the app notes it (`ui_theme = 1` in `settings.txt`) and from then on tells the theme only as the phone connects.
+On a unit that had run 3.4.5, 3.4.6 never asked the phone for the other theme: 3.4.5 had saved `ui_theme = 1`, which in 3.4.6 meant "only as the phone connects". The setting is now called `bars_theme` (2 as it comes), and the old line is dropped. Try it as written for 3.4.6 below.
+
+## What was new in 3.4.6, and how to try it
+
+In 3.4.5 a change of *Theme* ended the connection: the phone was asked for the other theme in the moment its picture started again, and said nothing more. Now it is asked three seconds into a running picture. Should the phone end the connection over that as well, the app notes it (`bars_theme = 1` in `settings.txt`) and from then on tells the theme only as the phone connects.
 
 To try it: *Settings*, *Theme*, *Dark*, back to Android Auto, and wait five seconds. Either the bars turn dark without a break, or the connection ends once more and never again for this reason. The log tells which.
 
