@@ -67,7 +67,13 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.6.0
+## What is new in Android Auto+ 3.6.1
+
+Fixes from the audit in issue #32 of the app's repository (by kamilpiwko), nothing new to see. A phone can no longer make the app write past the end of a name, get its own data sent back unencrypted during the handshake, or have 10 MB kept for a message it only announces. A live map that cannot be drawn is taken off the driver display instead of staying as a still picture. A stream of sound starts with what it should have in hand. Smaller things: the day and night fade, an IHU 3.0's display registers after a run that died, the Wi-Fi writer, the log (a turn's picture is no longer written into it whole).
+
+To try it: use it as ever, by cable and Wi-Fi, with the live map; nothing should be different.
+
+## What was new in 3.6.0
 
 Three contributions, on the main channel too. None of the three has been in a car in this form.
 
