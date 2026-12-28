@@ -41,7 +41,15 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.4.2, and how to try it
+## What is new in Android Auto+ 3.4.3, and how to try it
+
+| New | How to try it |
+|---|---|
+| **Turn by turn: Ours / App's** on the Advanced screen, *Ours* as it comes. With *App's*, the phone draws its own card with the next turn into the live map on the driver display, as Waze or Google Maps make it, and this app's card stays away. Waze's own card knows a roundabout's exit | Settings, *Advanced*, *Turn by turn*: *App's*, then plug the phone in again. Drive a route with Waze through a roundabout, with the live map on |
+
+*App's* is for the live map. The phone's card is larger than ours and is drawn by the phone where it likes; the *Transparency* slider is for our card only. The words and the small picture that the driver display shows without the live map stay ours: for a roundabout there, see *Roundabouts* in 3.4.2 below.
+
+## What is new in 3.4.2, and how to try it
 
 Roundabouts with Waze. In the drive of 28 December Waze told the app "exit 5" at a roundabout whose second exit of three was the one, and went on saying 5 for the turns after it, the arrival too. So the number Waze gives a car's turn display is not the exit. Waze's own picture on the screen was right, because Waze draws that itself.
 
