@@ -1,6 +1,6 @@
 # SPAppstore dev
 
-Test builds of [Android Auto+](https://github.com/aaayd/SensusAndroidAutoPlus), Player for Plex, Notify App and Display Sample, for [Homebrew](https://github.com/aaayd/SPAppstore), the app installer for Volvo Sensus head units.
+Test builds of [Android Auto+](https://github.com/aaayd/SensusAndroidAutoPlus), Player for Plex, Notify App, Display Sample and Internet Sample, for [Homebrew](https://github.com/aaayd/SPAppstore), the app installer for Volvo Sensus head units.
 Released versions are in [SPAppstore-Repo](https://github.com/aaayd/SPAppstore-Repo), which Homebrew starts with.
 
 > [!CAUTION]
@@ -14,8 +14,26 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 | Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 | Display Sample | 1.0.0 | 3.2 | aaayd | [Source](sources/DisplaySample-1.0.0.zip) (PolyForm Noncommercial 1.0.0) |
+| Internet Sample | 0.3.0 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/InternetSample-0.3.0.zip) (MIT, with [BearSSL](https://www.bearssl.org/) by Thomas Pornin and others: `THIRD-PARTY.md` in it) |
 
 To go back, choose an older version of Android Auto+ in Homebrew: 3.2.2, 3.2.1, 3.1.2, 3.1.1, 3.1.0 and those before it are here too, with their [sources](sources).
+
+## Internet Sample 0.3.0, and how to try it
+
+A small sample for developers: how an app makes requests to the internet. Eight buttons send GET, POST, PUT, PATCH and DELETE to [JSONPlaceholder](https://jsonplaceholder.typicode.com), a free test server, over HTTPS or plain HTTP, and show what it answers. Nothing is sent before you tap a button, and nothing about you or the car is in the requests. It has no service and changes no setting of the car.
+
+**It has not been in a car.** One build for the IHU 3.0, 3.1 and 3.2. All functions it uses are in the software of the 3.0 and the 3.2; none of the 3.1 was there to check.
+
+Park, and make sure the car is online:
+
+| Step | How to try it | Expected |
+|---|---|---|
+| HTTPS | Tap *Get* | `HTTP/1.1 200 OK` and a post. This way out, port 443, is known to work on an IHU 3.2 |
+| HTTP | Tap *HTTP*, then *Get* | the same. **Whether the unit lets port 80 out is what this build is to find out** |
+| The others | Tap each button once, with *HTTPS* | 200, and 201 for *Create*. *List* is long: scroll in it |
+| Size | Look at the app on the home screen | it opens short, below the car's own bar, with nothing cut off |
+
+If something fails, the reason is on the screen. For the log, plug in a USB stick while the app is open and wait 10 seconds: `Internet Sample-view.log` is on it.
 
 ## Display Sample 1.0.0, and how to try it
 
