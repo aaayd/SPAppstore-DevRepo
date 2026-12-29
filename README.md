@@ -10,7 +10,7 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.8.7 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.7.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
+| Android Auto+ | 3.8.8 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.8.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 | Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
@@ -107,11 +107,13 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.8.7, and how to try it
+## What is new in Android Auto+ 3.8.8, and how to try it
 
-**The fourth test of Android Auto without a cable, on top of 3.8.3.** It replaces 3.8.6. This build has not been in a car. With a cable, everything is as in 3.8.3.
+**The fifth test of Android Auto without a cable, on top of 3.8.3.** It replaces 3.8.7. This build has not been in a car. With a cable, everything is as in 3.8.3.
 
-3.8.7 was compared step by step with another developer's program that has done this in their car. What was missing or different:
+**New: the button *Force Wi-Fi*** on the app's first page, for tests. One tap has it tried now, without waiting and whatever was given up before: the hotspot goes on, and the phone is asked over Bluetooth. The phone has to be in the car's Bluetooth, and not on a cable. If nothing comes of it, the car gets its Wi-Fi back after two minutes.
+
+The rest is as in 3.8.7, which was compared step by step with another developer's program that has done this in their car. What was missing or different:
 
 - **The service is shown to the phone later**, once the car has finished connecting to it: 20 to 30 seconds after the phone came, not 10. Too early, and the car may never get to the phone's internet, which this needs.
 - The unit's number of devices on the hotspot was taken for its band. Both are read rightly now, and the log says whether a phone has really joined.
@@ -121,12 +123,13 @@ Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addres
 
 | Step | How |
 |---|---|
-| Install | In Homebrew **remove** Android Auto+ first, **restart the unit**, then install 3.8.7, and restart once more. Removing wipes the app's settings |
+| Install | In Homebrew **remove** Android Auto+ first, **restart the unit**, then install 3.8.8, and restart once more. Removing wipes the app's settings |
 | **Hotspot address** | **Most phones do not join without it, and no program can read it from the car.** Turn on the car's Wi-Fi hotspot and read its **BSSID**, such as `00:10:02:1A:2B:40`: in a Wi-Fi analyser app on a phone, or on a Windows computer that has joined it, with `netsh wlan show interfaces`. In the app: *Settings*, *Hotspot address*, type it in |
 | **Phone** | Turn on **Bluetooth tethering**, and leave Wi-Fi on. The car uses the phone's mobile data while the hotspot is on |
 | Pair | Remove the car in the phone's Bluetooth settings and pair it again, once |
 | **No cable** | A phone on the cable goes first, and then nothing is done without one |
 | Wait | Stay parked for two minutes. The hotspot goes on and the app opens by itself |
+| To try again | Tap *Force Wi-Fi* on the app's first page, and give it a minute and a half |
 | If it does not connect | The app's first page says why. Then plug the cable in: that must work as ever |
 | Go back | Remove it, restart, and install 3.8.2 |
 
