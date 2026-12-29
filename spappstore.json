@@ -6,17 +6,27 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.8.2",
-      "versionCode": 81,
-      "summary": "TEST: phone calls and the Assistant's microphone put right. Not tried in a car. If 3.8.1 is installed, remove it and restart the unit first.",
+      "version": "3.8.5",
+      "versionCode": 84,
+      "summary": "TEST: Android Auto without a cable, done anew. Not tried in a car. Remove the installed version and restart the unit first. How to: see the README of this repository.",
       "author": "aaayd",
-      "url": "packages/0x000000DA-3.8.2.zip",
-      "size": 1880999,
-      "sha256": "2716ffc94fb2ce0d5b5b25ca02b980402a6544c210e373339e17e5748ab8506f",
+      "url": "packages/0x000000DA-3.8.5.zip",
+      "size": 1892575,
+      "sha256": "43a96ffdf3d6b070f696e93b3161c43a5e389515361fc58f6033f40eb2b1b72e",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "3.8.2",
+          "versionCode": 81,
+          "url": "packages/0x000000DA-3.8.2.zip",
+          "size": 1880999,
+          "sha256": "2716ffc94fb2ce0d5b5b25ca02b980402a6544c210e373339e17e5748ab8506f",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "3.8.1",
           "versionCode": 80,
@@ -123,16 +133,6 @@
           "url": "packages/0x000000DA-3.4.8.zip",
           "size": 867788,
           "sha256": "5d0f5a34998b429ae24a120930bfa40e88639bc6d55a42dfc28ad72c2a2a4985",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "3.4.7",
-          "versionCode": 68,
-          "url": "packages/0x000000DA-3.4.7.zip",
-          "size": 867790,
-          "sha256": "040f1dc366cb7079a329209f9a3206b306fee1108e5418eba91d24095ff3838e",
           "ihu": [
             "3.2"
           ]

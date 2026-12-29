@@ -10,13 +10,13 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.8.2 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.2.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
+| Android Auto+ | 3.8.5 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.5.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 | Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
 | Internet Sample | 0.3.0 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/InternetSample-0.3.0.zip) (MIT, with [BearSSL](https://www.bearssl.org/) by Thomas Pornin and others: `THIRD-PARTY.md` in it) |
 
-To go back, choose an older version of Android Auto+ in Homebrew: those from 3.4.7 on are here too. The [sources](sources) go back further.
+To go back, choose an older version of Android Auto+ in Homebrew: those from 3.4.8 on are here too. The [sources](sources) go back further.
 
 ## Internet Sample 0.3.0, and how to try it
 
@@ -106,6 +106,44 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 | Standing and driving | *Settings*, *Picture only while the car stands*, *Yes*: the picture should show while standing, go away when you drive off and come back when you stop | Whether the car's messages are right: the log has a line `[car] speed level` for each |
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
+
+## What is new in Android Auto+ 3.8.5, and how to try it
+
+**A second test of Android Auto without a cable, on top of 3.8.3.** This build has not been in a car. With a cable, everything is as in 3.8.3.
+
+What was wrong in 3.8.1: the phone was told an address of the unit that the car's modem lets nobody through to. The modem passes the guests of its hotspot on to the unit only while the unit has its internet from a phone (or a stick), and only to the address it has there. The phone is now told that one. This is how another developer had it running in their car.
+
+**It needs three things, once:**
+
+| Step | How |
+|---|---|
+| Install | In Homebrew **remove** Android Auto+ first, **restart the unit**, then install 3.8.5. An update over a running service is rolled back. Removing wipes the app's settings |
+| Start | Restart the unit once more, so that it starts the service. Stay parked, no cable |
+| Pair | Remove the car in the phone's Bluetooth settings and pair it again. A phone paired before may not look for the new service |
+| **1. Internet** | Turn on **Bluetooth tethering** on the phone. In the car choose **Bluetooth** as its internet connection. If nothing is chosen there, the app chooses it, and it stays so. The car then uses the phone's mobile data |
+| **2. Hotspot address** | Turn on the car's Wi-Fi hotspot and read its **BSSID**, such as `00:10:02:1A:2B:40`: in a Wi-Fi analyser app on a phone, or on a Windows computer that has joined it, with `netsh wlan show interfaces`. In the app: *Settings*, *Hotspot address*, type it in. Without it only some phones connect |
+| **3. Wi-Fi** | Leave the phone's Wi-Fi on |
+| Wait | About a minute after the phone has connected to the car's Bluetooth; up to three the first time. The hotspot comes on and the app opens by itself |
+| If it does not connect | The app's first page says why. Then plug the cable in: that must work as ever |
+| With the cable | Use Android Auto on the cable once, with the hotspot's address typed in: the phone is then told about the car's hotspot too, and may connect better the next time without one |
+| Go back | Remove it, restart, and install 3.8.2 |
+
+While a phone is connected, the car is not in any other Wi-Fi network. *wireless = 0* in `settings.txt` turns all of this off.
+
+The logs are `service.log` and `view.log` in `\HDD3\homebrew\logs\AAProdigy`. No name, password or address is in them. The lines in the order in which they should come:
+
+| Line in `service.log` | Meaning |
+|---|---|
+| `[phone] one is in the car's Bluetooth` | the car has the phone |
+| `[internet] the car has it from a phone, over Bluetooth` | the car can be reached now. `[internet] none from the phone after ...` instead: tethering is off, or the car's internet is not set to Bluetooth |
+| `[bluetooth] the service is shown to phones: 0` | the phone can find it |
+| `[phone] it has not looked for the service: it is asked to, once` | only if the phone has not come by itself in half a minute |
+| `[phone] one has opened the service` | the phone has come. Without this line: pair it anew |
+| `[phone] it is told where the app listens` | the unit's address on the internet's side |
+| `[phone] it is told the hotspot, ..., with the address that was typed in` | its name, password and address |
+| `[phone] on the hotspot: 0` | it has joined. `-11` or `-3`: check the address |
+| `[app] 1 connections have come to it so far` | **the phone got through to the unit: no phone has come this far before** |
+| `[phone] Android Auto runs` | all of it worked |
 
 ## What is new in Android Auto+ 3.8.2, and how to try it
 
