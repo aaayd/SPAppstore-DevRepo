@@ -10,7 +10,7 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.8.9 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.9.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
+| Android Auto+ | 3.8.10 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.10.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 | Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
@@ -107,13 +107,15 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.8.9, and how to try it
+## What is new in Android Auto+ 3.8.10, and how to try it
 
-**The sixth test of Android Auto without a cable, on top of 3.8.3.** It replaces 3.8.8. In a car it has opened, and played music over the cable; the radio beside it and Android Auto without a cable have not been seen working there. With a cable, everything but the place on the home screen is as in 3.8.3.
+**The seventh test of Android Auto without a cable, on top of 3.8.3.** It replaces 3.8.9. This build has not been in a car. 3.8.9 has opened there, and played music over the cable; the radio beside it and Android Auto without a cable have not been seen working there. With a cable, everything but the place on the home screen is as in 3.8.3.
 
-**Do not install 3.8.9 over an older version.** The unit remembers which app was open in each place of the home screen. After an update from 3.8.8 or older it still remembers Android Auto+ in the media place, while the app is now in the place for other apps. At the next start it then waits for an app that never comes: the home screen stands still, and no app of Homebrew opens properly. This happened in a car. Remove the old version and restart the unit before installing, as in the table below. If it has happened: choose the radio, so that it takes the media place, and restart the unit. If that does not help, remove Android Auto+ in Homebrew and restart.
+**New: *Force Wi-Fi* and *Hotspot address* are always there.** In 3.8.9 both were hidden while the part of the app that meets phones did not run, and nothing said so. The unit starts that part with the car; after a bad start Homebrew turns that off. Now the app's first page says that it does not run, and the app starts it by itself after about 20 seconds, or at once when you tap *Force Wi-Fi*. Started that way it runs as long as the app is open.
 
-**New: the radio keeps its place.** The app was in the media place of the home screen, which is the radio's own. It is now in the place for other apps, at the bottom, so the radio can be opened while Android Auto goes on. To try it:
+**From 3.8.9 this version can be installed as an update. Do not install it over 3.8.8 or older.** The unit remembers which app was open in each place of the home screen. After an update from 3.8.8 or older it still remembers Android Auto+ in the media place, while the app is now in the place for other apps. At the next start it then waits for an app that never comes: the home screen stands still, and no app of Homebrew opens properly. This happened in a car. Remove the old version and restart the unit before installing, as in the table below. If it has happened: choose the radio, so that it takes the media place, and restart the unit. If that does not help, remove Android Auto+ in Homebrew and restart.
+
+**From 3.8.9: the radio keeps its place.** The app was in the media place of the home screen, which is the radio's own. It is now in the place for other apps, at the bottom, so the radio can be opened while Android Auto goes on. To try it:
 
 1. Open Android Auto+ and play music from the phone. Opening the app stops the radio once; the car does that itself.
 2. Open the radio on the home screen. It should play, the phone's music should stop, and Android Auto+ should stay open.
@@ -131,7 +133,8 @@ The rest is as in 3.8.7, which was compared step by step with another developer'
 
 | Step | How |
 |---|---|
-| Install | In Homebrew **remove** Android Auto+ first, **restart the unit**, then install 3.8.9, and restart once more. Removing wipes the app's settings |
+| Install over 3.8.9 | Update it in Homebrew, then restart the unit |
+| Install over an older one | In Homebrew **remove** Android Auto+ first, **restart the unit**, then install 3.8.10, and restart once more. Removing wipes the app's settings |
 | **Hotspot address** | **Most phones do not join without it, and no program can read it from the car.** Turn on the car's Wi-Fi hotspot and read its **BSSID**, such as `00:10:02:1A:2B:40`: in a Wi-Fi analyser app on a phone, or on a Windows computer that has joined it, with `netsh wlan show interfaces`. In the app: *Settings*, *Hotspot address*, type it in |
 | **Phone** | Turn on **Bluetooth tethering**, and leave Wi-Fi on. The car uses the phone's mobile data while the hotspot is on |
 | Pair | Remove the car in the phone's Bluetooth settings and pair it again, once |

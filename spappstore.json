@@ -6,13 +6,13 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.8.9",
-      "versionCode": 88,
-      "summary": "TEST: Android Auto without a cable, and the radio keeps its place beside it. Not tried in a car. Remove the installed version and restart the unit first. How to: see the README of this repository.",
+      "version": "3.8.10",
+      "versionCode": 89,
+      "summary": "TEST: Android Auto without a cable, and the radio keeps its place beside it. Not tried in a car. From 3.8.9: update. From an older one: remove it and restart the unit first. How to: see the README of this repository.",
       "author": "aaayd",
-      "url": "packages/0x000000DA-3.8.9.zip",
-      "size": 1896955,
-      "sha256": "16e9955b092f4ecfbf628e75a079c803ec1e1a3a33c34e3afdcf80831f41d795",
+      "url": "packages/0x000000DA-3.8.10.zip",
+      "size": 1897881,
+      "sha256": "de19ef8b57722ce9bc0305241589f09254ca6638f79cf8512f8c2ee11e771c99",
       "ihu": [
         "3.2"
       ],
