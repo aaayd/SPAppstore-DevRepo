@@ -1,6 +1,6 @@
 # SPAppstore dev
 
-Test builds of [Android Auto+](https://github.com/aaayd/SensusAndroidAutoPlus), Player for Plex, Notify App and Display Probe, for [Homebrew](https://github.com/aaayd/SPAppstore), the app installer for Volvo Sensus head units.
+Test builds of [Android Auto+](https://github.com/aaayd/SensusAndroidAutoPlus), Player for Plex, Notify App and Display Sample, for [Homebrew](https://github.com/aaayd/SPAppstore), the app installer for Volvo Sensus head units.
 Released versions are in [SPAppstore-Repo](https://github.com/aaayd/SPAppstore-Repo), which Homebrew starts with.
 
 > [!CAUTION]
@@ -13,13 +13,13 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 | Android Auto+ | 3.2.3 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.2.3.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 | Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
-| Display Probe | 0.2.0-beta | 3.2 | aaayd | [Source](sources/DisplayProbe-0.2.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
+| Display Sample | 1.0.0 | 3.2 | aaayd | [Source](sources/DisplaySample-1.0.0.zip) (PolyForm Noncommercial 1.0.0) |
 
 To go back, choose an older version of Android Auto+ in Homebrew: 3.2.2, 3.2.1, 3.1.2, 3.1.1, 3.1.0 and those before it are here too, with their [sources](sources).
 
-## Display Probe 0.2.0-beta, and how to try it
+## Display Sample 1.0.0, and how to try it
 
-A small proof of concept: shows pictures and a video on the 12.3-inch driver display, where the car's map is. 0.1.0 has shown its test pictures this way in one car; **this version and its video have not been in a car.** It changes no setting of the car, and nothing runs unless the app is open.
+A small proof of concept: shows pictures and a video on the 12.3-inch driver display, where the car's map is. It was called Display Probe before, whose 0.1.0 has shown its test pictures this way in one car; **this version and its video have not been in a car.** It changes no setting of the car, and nothing runs unless the app is open.
 
 Only parked:
 
@@ -31,7 +31,7 @@ Only parked:
 
 The car's own map comes back when the video ends, when you leave the app or drive off, and after a crash, at the latest when the app is opened again. *Full screen* takes the picture off too.
 
-The log is at `\HDD3\homebrew\logs\DisplayProbe\view.log`. 0.1.0, which logged the display unit's registers and the themes, is still here: [source](sources/DisplayProbe-0.1.0-beta.zip).
+The log is at `\HDD3\homebrew\logs\DisplaySample\view.log`. 0.1.0, which logged the display unit's registers and the themes, is still here as Display Probe: [source](sources/DisplayProbe-0.1.0-beta.zip).
 
 The Bad Apple!! video belongs to its makers and is not covered by the app's licence.
 
