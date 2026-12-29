@@ -10,13 +10,13 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.2.3 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.2.3.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
+| Android Auto+ | 3.8.2 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.2.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 | Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
 | Internet Sample | 0.3.0 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/InternetSample-0.3.0.zip) (MIT, with [BearSSL](https://www.bearssl.org/) by Thomas Pornin and others: `THIRD-PARTY.md` in it) |
 
-To go back, choose an older version of Android Auto+ in Homebrew: 3.2.2, 3.2.1, 3.1.2, 3.1.1, 3.1.0 and those before it are here too, with their [sources](sources).
+To go back, choose an older version of Android Auto+ in Homebrew: those from 3.4.7 on are here too. The [sources](sources) go back further.
 
 ## Internet Sample 0.3.0, and how to try it
 
@@ -106,6 +106,34 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 | Standing and driving | *Settings*, *Picture only while the car stands*, *Yes*: the picture should show while standing, go away when you drive off and come back when you stop | Whether the car's messages are right: the log has a line `[car] speed level` for each |
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
+
+## What is new in Android Auto+ 3.8.2, and how to try it
+
+**Phone calls and the Assistant's microphone.** It has not been in a car.
+
+The app no longer claims the microphone from the car; it only opens it, as the car's original Android Auto does. While an app holds that claim, the car refuses a phone call its sound, so that nobody hears anybody. And the car could take the claim back while you spoke, after which the phone got nothing but silence.
+
+- A microphone that does not open, or that stops, is opened again by itself after half a second.
+- The app no longer switches on the car's noise canceler, which stayed on for whatever used the microphone next.
+- The car's second sound output is given back when music starts.
+
+It is built on 3.8.0, without the wireless test of 3.8.1. From 3.8.0 it has *Head-up display*, on the driver display's page of the settings: off as it comes, and not tried in a car either.
+
+| Step | How to try it |
+|---|---|
+| Install | If **3.8.1** is installed: **remove** it in Homebrew, **restart the unit**, then install 3.8.2. Removing wipes the app's settings. From any other version, just update |
+| Restart | Restart the unit once after installing: an older version may have left the microphone switched over |
+| Calls | Make one and take one, by cable, with music on. Start one with the Assistant too, and have somebody call while it listens. Do both sides hear each other? |
+| Assistant | Use it several times: with music, with the radio, right after a spoken direction, and with the voice button pressed again while it listens |
+| Loudness | Does it understand you as well as before while driving? Without the noise canceler the microphone may be louder or noisier |
+
+The log is `view.log` in `\HDD3\homebrew\logs\AAProdigy`. The lines that tell:
+
+| Line | Meaning |
+|---|---|
+| `[mic] waveInOpen, device ...: 0` | the microphone is open |
+| `[mic] closed: ... the loudest ... of 32767` | how loud you were; near 0 is silence |
+| `[mic] opened again in half a second` | it had stopped or did not open, and is tried again |
 
 ## What is new in Android Auto+ 3.8.1, and how to try it
 
