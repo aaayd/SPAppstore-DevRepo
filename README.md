@@ -13,7 +13,7 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 | Android Auto+ | 3.2.3 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.2.3.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 | Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
-| Display Sample | 1.0.0 | 3.2 | aaayd | [Source](sources/DisplaySample-1.0.0.zip) (PolyForm Noncommercial 1.0.0) |
+| Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
 | Internet Sample | 0.3.0 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/InternetSample-0.3.0.zip) (MIT, with [BearSSL](https://www.bearssl.org/) by Thomas Pornin and others: `THIRD-PARTY.md` in it) |
 
 To go back, choose an older version of Android Auto+ in Homebrew: 3.2.2, 3.2.1, 3.1.2, 3.1.1, 3.1.0 and those before it are here too, with their [sources](sources).
@@ -35,9 +35,11 @@ Park, and make sure the car is online:
 
 If something fails, the reason is on the screen. For the log, plug in a USB stick while the app is open and wait 10 seconds: `Internet Sample-view.log` is on it.
 
-## Display Sample 1.0.0, and how to try it
+## Display Sample 1.0.1, and how to try it
 
 A small proof of concept: shows pictures and a video on the 12.3-inch driver display, where the car's map is. It was called Display Probe before, whose 0.1.0 has shown its test pictures this way in one car; **this version and its video have not been in a car.** It changes no setting of the car, and nothing runs unless the app is open.
+
+New in 1.0.1: it knows the display driver of the IHU 3.0 (11.37) as well as that of the 3.2 (11.103), whose registers have other numbers. Both were read from the firmware and tried in an emulator only. With any other driver it says so in the log and leaves the display alone. It also copies its pictures faster.
 
 Only parked:
 
@@ -46,6 +48,7 @@ Only parked:
 | Before | Close Android Auto+, and choose the map view on the driver display |
 | Pictures | Tap *Grid*, *Colours* or *White*. Tap another one to change, or the same one again to take it off |
 | Video | Tap *Bad Apple*: 3:39, 30 pictures a second, no sound. Is it smooth? |
+| Log | After a tap it says which driver was found: `the driver is version ..., as on an IHU ...` |
 
 The car's own map comes back when the video ends, when you leave the app or drive off, and after a crash, at the latest when the app is opened again. *Full screen* takes the picture off too.
 
