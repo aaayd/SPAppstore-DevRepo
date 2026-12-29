@@ -10,7 +10,7 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.8.8 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.8.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
+| Android Auto+ | 3.8.9 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.9.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 | Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
@@ -107,11 +107,17 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.8.8, and how to try it
+## What is new in Android Auto+ 3.8.9, and how to try it
 
-**The fifth test of Android Auto without a cable, on top of 3.8.3.** It replaces 3.8.7. This build has not been in a car. With a cable, everything is as in 3.8.3.
+**The sixth test of Android Auto without a cable, on top of 3.8.3.** It replaces 3.8.8. This build has not been in a car. With a cable, everything but the place on the home screen is as in 3.8.3.
 
-**New: the button *Force Wi-Fi*** on the app's first page, for tests. One tap has it tried now, without waiting and whatever was given up before: the hotspot goes on, and the phone is asked over Bluetooth. The phone has to be in the car's Bluetooth, and not on a cable. If nothing comes of it, the car gets its Wi-Fi back after two minutes.
+**New: the radio keeps its place.** The app was in the media place of the home screen, which is the radio's own. It is now in the place for other apps, at the bottom, so the radio can be opened while Android Auto goes on. To try it:
+
+1. Open Android Auto+ and play music from the phone. Opening the app stops the radio once; the car does that itself.
+2. Open the radio on the home screen. It should play, the phone's music should stop, and Android Auto+ should stay open.
+3. Play music on the phone again. Whether the car gives the app the sound back by itself is not known yet. If it stays silent, restart the unit. The log tells what happened.
+
+**From 3.8.8: the button *Force Wi-Fi*** on the app's first page, for tests. One tap has it tried now, without waiting and whatever was given up before: the hotspot goes on, and the phone is asked over Bluetooth. The phone has to be in the car's Bluetooth, and not on a cable. If nothing comes of it, the car gets its Wi-Fi back after two minutes.
 
 The rest is as in 3.8.7, which was compared step by step with another developer's program that has done this in their car. What was missing or different:
 
@@ -123,7 +129,7 @@ The rest is as in 3.8.7, which was compared step by step with another developer'
 
 | Step | How |
 |---|---|
-| Install | In Homebrew **remove** Android Auto+ first, **restart the unit**, then install 3.8.8, and restart once more. Removing wipes the app's settings |
+| Install | In Homebrew **remove** Android Auto+ first, **restart the unit**, then install 3.8.9, and restart once more. Removing wipes the app's settings |
 | **Hotspot address** | **Most phones do not join without it, and no program can read it from the car.** Turn on the car's Wi-Fi hotspot and read its **BSSID**, such as `00:10:02:1A:2B:40`: in a Wi-Fi analyser app on a phone, or on a Windows computer that has joined it, with `netsh wlan show interfaces`. In the app: *Settings*, *Hotspot address*, type it in |
 | **Phone** | Turn on **Bluetooth tethering**, and leave Wi-Fi on. The car uses the phone's mobile data while the hotspot is on |
 | Pair | Remove the car in the phone's Bluetooth settings and pair it again, once |
