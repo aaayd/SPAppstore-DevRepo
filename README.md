@@ -109,7 +109,9 @@ Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addres
 
 ## What is new in Android Auto+ 3.8.9, and how to try it
 
-**The sixth test of Android Auto without a cable, on top of 3.8.3.** It replaces 3.8.8. This build has not been in a car. With a cable, everything but the place on the home screen is as in 3.8.3.
+**The sixth test of Android Auto without a cable, on top of 3.8.3.** It replaces 3.8.8. In a car it has opened, and played music over the cable; the radio beside it and Android Auto without a cable have not been seen working there. With a cable, everything but the place on the home screen is as in 3.8.3.
+
+**Do not install 3.8.9 over an older version.** The unit remembers which app was open in each place of the home screen. After an update from 3.8.8 or older it still remembers Android Auto+ in the media place, while the app is now in the place for other apps. At the next start it then waits for an app that never comes: the home screen stands still, and no app of Homebrew opens properly. This happened in a car. Remove the old version and restart the unit before installing, as in the table below. If it has happened: choose the radio, so that it takes the media place, and restart the unit. If that does not help, remove Android Auto+ in Homebrew and restart.
 
 **New: the radio keeps its place.** The app was in the media place of the home screen, which is the radio's own. It is now in the place for other apps, at the bottom, so the radio can be opened while Android Auto goes on. To try it:
 
