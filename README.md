@@ -10,7 +10,7 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.8.6 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.6.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
+| Android Auto+ | 3.8.7 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.7.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 | Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
@@ -107,26 +107,30 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.8.6, and how to try it
+## What is new in Android Auto+ 3.8.7, and how to try it
 
-**The third test of Android Auto without a cable, on top of 3.8.3.** It replaces 3.8.5. This build has not been in a car. With a cable, everything is as in 3.8.3.
+**The fourth test of Android Auto without a cable, on top of 3.8.3.** It replaces 3.8.6. This build has not been in a car. With a cable, everything is as in 3.8.3.
 
-What was wrong in 3.8.5, seen in a car's log:
+3.8.7 was compared step by step with another developer's program that has done this in their car. What was missing or different:
 
-- It waited for the phone's internet before it did anything, and that never came. So the hotspot never went on. Now the hotspot goes on as soon as the phone asks, as in 3.8.1.
-- **It took the car's Wi-Fi internet away** as soon as a phone was in Bluetooth, and did not give it back. Now nothing is touched before the hotspot is on, and the car gets its Wi-Fi and its choice of internet back when the phone has gone or the car is turned off. If you had 3.8.5, look at the internet connection in the car's settings once, and choose there what you had.
-- Once the car had been turned off, its service did not start again until the next full restart of the unit.
+- **The service is shown to the phone later**, once the car has finished connecting to it: 20 to 30 seconds after the phone came, not 10. Too early, and the car may never get to the phone's internet, which this needs.
+- The unit's number of devices on the hotspot was taken for its band. Both are read rightly now, and the log says whether a phone has really joined.
+- When the car's internet is switched to the phone, the hotspot may go off for a moment. That is no longer taken for somebody turning it off, which had stopped everything for ten minutes.
+- The log has the car's answer to being asked for the phone's internet: it tells whether Bluetooth tethering is the trouble.
+- The service signs off properly when the car is turned off, and clears away what a crash has left in the car's Bluetooth.
 
 | Step | How |
 |---|---|
-| Install | In Homebrew **remove** Android Auto+ first, **restart the unit**, then install 3.8.6, and restart once more. Removing wipes the app's settings |
-| **Hotspot address** | **Most phones do not join without it.** Turn on the car's Wi-Fi hotspot and read its **BSSID**, such as `00:10:02:1A:2B:40`: in a Wi-Fi analyser app on a phone, or on a Windows computer that has joined it, with `netsh wlan show interfaces`. In the app: *Settings*, *Hotspot address*, type it in |
+| Install | In Homebrew **remove** Android Auto+ first, **restart the unit**, then install 3.8.7, and restart once more. Removing wipes the app's settings |
+| **Hotspot address** | **Most phones do not join without it, and no program can read it from the car.** Turn on the car's Wi-Fi hotspot and read its **BSSID**, such as `00:10:02:1A:2B:40`: in a Wi-Fi analyser app on a phone, or on a Windows computer that has joined it, with `netsh wlan show interfaces`. In the app: *Settings*, *Hotspot address*, type it in |
 | **Phone** | Turn on **Bluetooth tethering**, and leave Wi-Fi on. The car uses the phone's mobile data while the hotspot is on |
 | Pair | Remove the car in the phone's Bluetooth settings and pair it again, once |
 | **No cable** | A phone on the cable goes first, and then nothing is done without one |
-| Wait | Stay parked. The hotspot goes on and the app opens by itself, within a minute after the phone has connected to the car's Bluetooth |
+| Wait | Stay parked for two minutes. The hotspot goes on and the app opens by itself |
 | If it does not connect | The app's first page says why. Then plug the cable in: that must work as ever |
 | Go back | Remove it, restart, and install 3.8.2 |
+
+If you had 3.8.5, look at the internet connection in the car's settings once, and choose there what you had: that build may have changed it for good.
 
 While a phone is connected without a cable, the car is not in any other Wi-Fi network. To send logs over Wi-Fi, turn the phone's Bluetooth off and wait two minutes. *wireless = 0* in `settings.txt` turns all of this off.
 
