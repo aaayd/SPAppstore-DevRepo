@@ -52,7 +52,7 @@ Only parked:
 
 The car's own map comes back when the video ends, when you leave the app or drive off, and after a crash, at the latest when the app is opened again. *Full screen* takes the picture off too.
 
-The log is at `\HDD3\homebrew\logs\DisplaySample\view.log`. 0.1.0, which logged the display unit's registers and the themes, is still here as Display Probe: [source](sources/DisplayProbe-0.1.0-beta.zip).
+The log is at `\HDD3\Qt\0x000000DD\data\view.log`, that of the run before beside it as `view.1.log`. 0.1.0, which logged the display unit's registers and the themes, is still here as Display Probe: [source](sources/DisplayProbe-0.1.0-beta.zip).
 
 The Bad Apple!! video belongs to its makers and is not covered by the app's licence.
 
