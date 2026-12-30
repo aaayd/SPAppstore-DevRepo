@@ -10,7 +10,7 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.8.11 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.11.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
+| Android Auto+ | 3.8.13 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.13.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 | Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
@@ -107,13 +107,15 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.8.11, and how to try it
+## What is new in Android Auto+ 3.8.13, and how to try it
 
-**The eighth test of Android Auto without a cable, on top of 3.8.3.** It replaces 3.8.10. This build has not been in a car. 3.8.9 has opened there, and played music over the cable; Android Auto without a cable has not been seen working there. With a cable, everything is as in 3.8.3.
+**The ninth test of Android Auto without a cable, now on top of 3.8.12 from the beta list.** It replaces 3.8.11. This build has not been in a car. 3.8.9 has opened there, and played music over the cable; Android Auto without a cable has not been seen working there. With a cable, everything is as in 3.8.12.
+
+**New, all from 3.8.12:** by cable the phone connects sooner, as the app looks for it while its page is still loading and no longer gives the car four seconds first. The wrong USB socket is named after about four seconds. Full screen is asked for during two minutes after the car's start. And by Salru13: the live map no longer blinks black between day and night, and spoken directions are heard without music before them. **What meets the phone without a cable is the same as in 3.8.11.**
 
 **From 3.8.10: *Force Wi-Fi* and *Hotspot address* are always there.** In 3.8.9 both were hidden while the part of the app that meets phones did not run, and nothing said so. The unit starts that part with the car; after a bad start Homebrew turns that off. Now the app's first page says that it does not run, and the app starts it by itself after about 20 seconds, or at once when you tap *Force Wi-Fi*. Started that way it runs as long as the app is open.
 
-**New: Android Auto+ is an audio app again,** in the media place of the home screen, as up to 3.8.8. 3.8.9 and 3.8.10 had it at the bottom, with the other apps. The media place is the radio's own, so the radio and Android Auto+ take turns there.
+**From 3.8.11: Android Auto+ is an audio app again,** in the media place of the home screen, as up to 3.8.8. 3.8.9 and 3.8.10 had it at the bottom, with the other apps. The media place is the radio's own, so the radio and Android Auto+ take turns there.
 
 **Do not install it over 3.8.9 or 3.8.10.** The unit remembers which app was open in each place of the home screen. After such an update it still looks for Android Auto+ among the other apps. At the next start it then waits for an app that never comes: the home screen stands still, and no app of Homebrew opens properly. This happened in a car, the other way round. Remove the old version and restart the unit before installing, as in the table below. If it has happened: open another app from the bottom of the home screen, so that it takes that place, and restart the unit. If that does not help, remove Android Auto+ in Homebrew and restart.
 
@@ -129,8 +131,8 @@ The rest is as in 3.8.7, which was compared step by step with another developer'
 
 | Step | How |
 |---|---|
-| Install over 3.8.9 or 3.8.10 | In Homebrew **remove** Android Auto+ first, **restart the unit**, then install 3.8.11, and restart once more. Removing wipes the app's settings |
-| Install over 3.8.8 or older | Update it in Homebrew, then restart the unit |
+| Install over 3.8.9 or 3.8.10 | In Homebrew **remove** Android Auto+ first, **restart the unit**, then install 3.8.13, and restart once more. Removing wipes the app's settings |
+| Install over 3.8.11, 3.8.12, or 3.8.8 and older | Update it in Homebrew, then restart the unit |
 | **Hotspot address** | **Most phones do not join without it, and no program can read it from the car.** Turn on the car's Wi-Fi hotspot and read its **BSSID**, such as `00:10:02:1A:2B:40`: in a Wi-Fi analyser app on a phone, or on a Windows computer that has joined it, with `netsh wlan show interfaces`. In the app: *Settings*, *Hotspot address*, type it in |
 | **Phone** | Turn on **Bluetooth tethering**, and leave Wi-Fi on. The car uses the phone's mobile data while the hotspot is on |
 | Pair | Remove the car in the phone's Bluetooth settings and pair it again, once |

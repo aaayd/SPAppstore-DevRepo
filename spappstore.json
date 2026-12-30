@@ -6,13 +6,13 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.8.11",
-      "versionCode": 90,
+      "version": "3.8.13",
+      "versionCode": 93,
       "summary": "TEST: Android Auto without a cable. Not tried in a car. Over 3.8.9 or 3.8.10: remove it and restart the unit first. Over an older one: update. How to: see the README of this repository.",
       "author": "aaayd",
-      "url": "packages/0x000000DA-3.8.11.zip",
-      "size": 1897877,
-      "sha256": "7af8921a23b05b3c5da138fb574cbbd34a6dd92ac0267fa48783c46ccaca5b54",
+      "url": "packages/0x000000DA-3.8.13.zip",
+      "size": 1901585,
+      "sha256": "df52fb35439a5758f5d0e574cf5b53bd9c8ebf42dd8c035400b6c81059d0d37b",
       "ihu": [
         "3.2"
       ],
