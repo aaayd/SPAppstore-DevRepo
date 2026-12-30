@@ -6,13 +6,13 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.8.16",
-      "versionCode": 96,
-      "summary": "TEST: Android Auto without a cable, a button for the car's sound or the phone's, and the car's own microphone channel. Not tried in a car. Over 3.8.9 or 3.8.10: remove it and restart the unit first. Over an older one: update. How to: see the README of this repository.",
+      "version": "3.8.17",
+      "versionCode": 97,
+      "summary": "TEST: Android Auto without a cable, a button for the car's sound or the phone's, the car's own microphone channel, and the head-up display that starts now (off as it comes). Not tried in a car. Over 3.8.9 or 3.8.10: remove it and restart the unit first. Over an older one: update. How to: see the README of this repository.",
       "author": "aaayd",
-      "url": "packages/0x000000DA-3.8.16.zip",
-      "size": 1909870,
-      "sha256": "78ae9401ff0e480f6f78f5ce77087da901ce35e2dd1c9e037b4437e1cd7865f5",
+      "url": "packages/0x000000DA-3.8.17.zip",
+      "size": 1926669,
+      "sha256": "e4d23c286640e1e09067bd5e88a39d41c20871468a480c17e7d97af8fee4fffd",
       "ihu": [
         "3.2"
       ],
