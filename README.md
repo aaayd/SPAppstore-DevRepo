@@ -1,6 +1,6 @@
 # SPAppstore dev
 
-Test builds of [Android Auto+](https://github.com/aaayd/SensusAndroidAutoPlus), Player for Plex, Notify App, Display Sample and Internet Sample, for [Homebrew](https://github.com/aaayd/SPAppstore), the app installer for Volvo Sensus head units.
+Test builds of [Android Auto+](https://github.com/aaayd/SensusAndroidAutoPlus), Player for Plex, Notify App, Display Sample, Internet Sample and Web Browser, for [Homebrew](https://github.com/aaayd/SPAppstore), the app installer for Volvo Sensus head units.
 Released versions are in [SPAppstore-Repo](https://github.com/aaayd/SPAppstore-Repo), which Homebrew starts with.
 
 > [!CAUTION]
@@ -15,8 +15,28 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 | Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
 | Internet Sample | 0.3.0 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/InternetSample-0.3.0.zip) (MIT, with [BearSSL](https://www.bearssl.org/) by Thomas Pornin and others: `THIRD-PARTY.md` in it) |
+| Web Browser | 0.1.0 | 3.2 | aaayd | [Source](sources/WebBrowser-0.1.0.zip) (MIT) |
 
 To go back, choose an older version of Android Auto+ in Homebrew: those from 3.4.8 on are here too. The [sources](sources) go back further.
+
+## Web Browser 0.1.0, and how to try it
+
+A proof of concept: a small browser on the web engine that the car already has (WebKit of Qt 5.1, from 2013). It has a start page, an address and search field, a keyboard, zoom and full screen.
+
+**It has not been in a car.** On a PC the same engine, with this app's own network code, opened all nine pages of the start page. Whether an app may load the engine in the car, and whether the car's firewall lets it out, is what this build is to find out.
+
+Park, and make sure the car is online:
+
+| Step | How to try it | Expected |
+|---|---|---|
+| Engine | Tap *Test page* | a white page, "Example Domain". If a sentence comes instead, that is the result: please send the log |
+| Real pages | *Wikipedia*, then *BBC News* | text and pictures; a finger scrolls, a tap opens a link |
+| Typing | *DuckDuckGo*, tap its field, type, *Enter* | the keyboard comes by itself, then results |
+| Size | the button with four corners, and the one with 100% | full screen; bigger text |
+
+What it cannot do: video and sound, most modern web apps, sites with a "checking your browser" page. A drop-down list takes its next entry with each tap. The engine is old and has known security holes: **type no passwords**.
+
+For the log, plug in a USB stick while the app is open and wait 10 seconds: `Web Browser-view.log` is on it. It names the websites you opened. The lines that matter most: `Qt5WebKit.dll: loaded` or `NOT loaded`, and `the first connection works without registration` or `after registration`.
 
 ## Internet Sample 0.3.0, and how to try it
 

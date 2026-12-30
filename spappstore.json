@@ -297,6 +297,20 @@
           ]
         }
       ]
+    },
+    {
+      "id": "0x000000DF",
+      "name": "Web Browser",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "Proof of concept: a small web browser on the car's own web engine from 2013. Simple pages work, many modern ones do not; no video. Use it only while parked. TEST BUILD, not yet tried in a car.",
+      "author": "aaayd",
+      "url": "packages/0x000000DF-0.1.0.zip",
+      "size": 207793,
+      "sha256": "afe01e5c1308720681b393458bae384b7594f2beef34a9294bfc801127a953f8",
+      "ihu": [
+        "3.2"
+      ]
     }
   ]
 }
