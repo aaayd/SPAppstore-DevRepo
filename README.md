@@ -1,6 +1,6 @@
 # SPAppstore dev
 
-Test builds of [Android Auto+](https://github.com/aaayd/SensusAndroidAutoPlus), Player for Plex, Notify App, Display Sample, Internet Sample and Web Browser, for [Homebrew](https://github.com/aaayd/SPAppstore), the app installer for Volvo Sensus head units.
+Test builds of [Android Auto+](https://github.com/aaayd/SensusAndroidAutoPlus), Player for Plex, Notify App, Display Sample, Internet Sample, Web Browser and Screen Off, for [Homebrew](https://github.com/aaayd/SPAppstore), the app installer for Volvo Sensus head units.
 Released versions are in [SPAppstore-Repo](https://github.com/aaayd/SPAppstore-Repo), which Homebrew starts with.
 
 > [!CAUTION]
@@ -16,9 +16,30 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
 | Internet Sample | 0.3.0 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/InternetSample-0.3.0.zip) (MIT, with [BearSSL](https://www.bearssl.org/) by Thomas Pornin and others: `THIRD-PARTY.md` in it) |
 | Web Browser | 0.1.0 | 3.2 | aaayd | [Source](sources/WebBrowser-0.1.0.zip) (MIT) |
+| Screen Off | 0.1.0 | 3.2 | aaayd | [Source](sources/ScreenOff-0.1.0.zip) (MIT) |
 
 To go back, choose an older version of Android Auto+ in Homebrew: those from 3.4.10 on are here too. The [sources](sources) go back further.
 
+## Screen Off 0.1.0, and how to try it
+
+Turns the **backlight** of the centre screen off, not just the picture: the car's own "screen off" leaves the light on behind a black picture. A tap on the screen or the home button turns it on again, as bright as it was.
+
+**It has not been in a car.** The switch was read from the firmware of the IHU 3.0 and 3.2: the head unit sends the display a brightness from 0 to 1023, and the car's own home screen program sets 0 itself for a moment at a warm start. Whether the light is really out at 0, or only as dim as it gets, is what this build is to find out. It is listed for the IHU 3.2 only until one has run it.
+
+Park for the first try:
+
+| Step | How to try it | Expected |
+|---|---|---|
+| Off | Open the app, tap *Turn the screen off* | the app goes to full screen, then the screen is dark. Is the light out, or is it a dark grey? |
+| Tap | Tap the screen anywhere | on again, as bright as before |
+| Home button | Off again, then press the home button | on again, and the home screen |
+| Camera | Off again, then choose reverse | on again by itself, with the camera's picture. Not seen on an IHU 3.2 yet: if it stays dark, tap |
+
+What it cannot do: a pop-up (an incoming call, a warning) does not turn the screen on, because nothing tells an app about it. And the display has the brightness it had when it was turned off until the unit is restarted; whether it still dims by itself for day and night after that is not known.
+
+If the screen ever stays dark: tap it, press the home button, or restart the unit (hold the home button until it restarts, about 20 seconds). The app puts the light back when it is closed, when it crashes and when it is ended from outside, and checks once more at its next start.
+
+The log is in the folder all Homebrew apps share, `\HDD3\homebrew\logs\ScreenOff`, which Remote Logger sends. The lines that matter most: `[screen] the display's driver is open`, `[screen] off: brightness 0 is set`, `the display reports ...: brightness N` a second later, and `[screen] on again (...)` with the reason.
 ## Web Browser 0.1.0, and how to try it
 
 A proof of concept: a small browser on the web engine that the car already has (WebKit of Qt 5.1, from 2013). It has a start page, an address and search field, a keyboard, zoom and full screen.

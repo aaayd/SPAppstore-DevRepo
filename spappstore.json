@@ -305,6 +305,20 @@
       ]
     },
     {
+      "id": "0x000000E1",
+      "name": "Screen Off",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "Turns the backlight of the centre screen off, not just the picture. Tap the screen or press the home button to turn it on again. TEST BUILD, not yet tried in a car.",
+      "author": "aaayd",
+      "url": "packages/0x000000E1-0.1.0.zip",
+      "size": 41804,
+      "sha256": "8eb4d997067d72f6ec74de65b055d005c1dfaecee8d4b85e413ec7247065834a",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
       "id": "0x000000DF",
       "name": "Web Browser",
       "version": "0.1.0",
