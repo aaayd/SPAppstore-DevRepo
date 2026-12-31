@@ -10,7 +10,7 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.8.18 | 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.18.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
+| Android Auto+ | 3.8.20 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.20.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 | Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
@@ -127,124 +127,11 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.8.18, and how to try it
+## Android Auto+ 3.8.20: the same as on the beta list
 
-**Telephone calls are meant to go through the car now.** Tried on a PC only, not in a car. The sound of a call goes over Bluetooth, also with Android Auto on the cable. The car's own Android Auto tells the phone the car's Bluetooth address, so that the phone connects for calls and sends them there. This app never did, and then the phone decides: a call can end up on its own loudspeaker and microphone. Now the app asks the car for the address and tells the phone.
+This is the very package of the [beta list](https://github.com/aaayd/SPAppstore-Repo/tree/beta), byte for byte: what is in it is in its [changes](https://github.com/aaayd/SPAppstore-Repo/blob/beta/pages/0x000000DA/CHANGELOG.md). It has **no Android Auto without a cable**: the wireless tests ended with 3.8.18, whose source is in [sources](sources). Not tried in a car.
 
-- **Pair the phone with the car**, and leave *Phone calls* on for the car in the phone's Bluetooth settings. The app does not pair it.
-- **The part for wireless leaves a phone on the cable alone.** Up to now the phone asked it every 5 seconds and was sent away each time. In one log the phone then lost the car's Bluetooth, calls included. That this was the reason is likely, not proven.
-- ***Mic channel* is set back to *Shared*, once.** *Car's own*, as 3.8.16 and 3.8.17 came, can make the car refuse a call its sound. You can choose it again once calls work.
-- While the phone uses the car for calls, it does not play music over Bluetooth. With the car's own Android Auto it is the same.
-- If calls got worse: `bluetooth_address = off` in the app's `settings.txt` leaves the first part out.
-
-| Try this first | What should happen |
-|---|---|
-| Update, restart the unit, unlock the phone and plug it in. Wait a minute | the phone's Bluetooth settings show the car as connected **for calls** |
-| Parked: call somebody from the car's screen | **you hear each other through the car** |
-| Have somebody call you | the same |
-| Have the assistant call somebody | the same |
-| Send the log, whatever happened | it says whether the phone was told the address, whether it asked, and whether a call's sound came to the car |
-
-## From 3.8.17
-
-Four pull requests. Their changes were tried on a PC in this build, not in a car.
-
-**Head-up display** ([#56](https://github.com/aaayd/SensusAndroidAutoPlus/pull/56) by elliotnash). Up to now the part of the app that draws the next turn on the windscreen never started. Now it does, in the author's 3.2 car. It is off as it comes: *Settings*, *Driver display*, *Head-up display*. It puts a small library into the memory of the car's own program for the driver display, so **switch it on for the first time while parked**: a mistake there can make the driver display go dark until the unit restarts. Added here: it does nothing if that program is not exactly one of the two that are known, and it has been run on a PC against a stand-in for it. On an IHU 3.0 nobody has seen it.
-
-**Made small while the car drives, the app stays small** ([#54](https://github.com/aaayd/SensusAndroidAutoPlus/pull/54) by samazak). It could go back to full screen by itself in the first two minutes. If the unit itself makes it small while you drive, you now have to make it large by hand.
-
-**A smoother live map on an IHU 3.0** ([#55](https://github.com/aaayd/SensusAndroidAutoPlus/pull/55) by Salru13). Measured in the author's 3.0 car with nearly the same code: 28 pictures a second in place of 21. An IHU 3.1 or 3.2 draws its map as before.
-
-**Faster and more tests** ([#46](https://github.com/aaayd/SensusAndroidAutoPlus/pull/46) by samazak). Nothing in the app. One of them showed that 3.8.16 kept the car's microphone for a moment too long when a call came in: now it is given back as soon as the car takes the sound.
-
-**From 3.8.16: the car's own microphone channel.** The app asks the car for its microphone and its noise canceler before the assistant listens, as the car's own software does it for an app. In *Settings*, *Advanced*, *Mic channel*: *Car's own*, or *Shared*, as it comes again and as in 3.8.2 to 3.8.15.
-
-**Mind your telephone calls with it.** While an app has the microphone in this way, the car can refuse a call its sound, and nobody hears anybody. That is why 3.8.2 had stopped asking. Now the microphone is given back as soon as the assistant has finished or the car takes the sound, and after 12 seconds in any case. A call that comes in while the assistant listens may still be hit. If a call has no sound all the same, choose *Shared* and send the log.
-
-**Directions on the car's own channel** (*Voice channel*: *Car's own*): the app now asks for the car's second sound output beside it and switches its muting off, which may be what it takes to hear them.
-
-**From 3.8.15: a button for whose sound plays, the car's or the phone's.** The car's own page for the radio or a USB stick takes the place of Android Auto+ on the home screen, and the app often closes then. With this button that page need not be opened:
-
-- In the small view: the third round button. A radio brings the car's sound, a phone brings the phone's.
-- On the app's own page, by the gear in the small view and then *Home*: *Sound*, *Car audio* or *Phone*. Full screen itself has no button, as the phone's picture fills it.
-
-*Car audio* is what played last before the phone: the radio, a USB stick, Bluetooth. To change from the radio to a USB stick, the car's own page is still needed. The button is there only with the setting below, and once the app has seen the car play something.
-
-**The setting is now called *Car audio*: *Stops* or *Stays on*.** In *Settings*, *Advanced*. It was *Keep radio on* in 3.8.14, and what was chosen there stays. As it comes it is *Stops*, and nothing changes. With *Stays on*, opening Android Auto+ does not end the radio, and a phone that connects does not start its music by itself.
-
-**From 3.8.15: the voice button on the steering wheel.** It often had to be held a second time. The car's word that the button is held can be gone after 3 ms, and the app missed it now and then: seen in the logs of a car. Now it looks more often and takes the word at once. If it misses the hold all the same but saw the press, it asks the phone when you let go. A short press is still the car's own voice control.
-
-**The volume of directions.** *Settings*, *Advanced*, *Voice channel*: *Car's own* plays them on the car's own channel for directions, with the car's volume for it. The car allows that, as logs show. But the app ran out of speech there several times a second, which made clicks and could make gaps: that is corrected. Whether it is heard well is still open, as another developer found this channel silent in their car when it was asked for in another way. If you hear no directions, set it back to *With music*, and use *Voice volume* there.
-
-**None of the car audio part has been tried in a car.** The way the car is asked for another source is the one of [SensusCarPlay](https://github.com/klusekP/SensusCarPlay-Source), where it works in cars. The rule for who gets the sound is by samazak. Only for IHU 3.1 and 3.2; in a car whose software differs, the app leaves the source alone and the log says so.
-
-| Try this | What should happen |
-|---|---|
-| Update from 3.8.14 to 3.8.17 in Homebrew and restart the unit. *Settings*, *Advanced*, *Car audio*: *Stays on* | |
-| Play the radio, then open Android Auto+ | a short gap, then the radio goes on |
-| Connect the phone, and tap the round button with the phone | the phone plays |
-| Tap the round button with the radio | the radio plays. **Does Android Auto+ stay on the screen?** |
-| The same with music from a USB stick in place of the radio | the music of the stick goes on |
-| Change the station or the song with the steering wheel | |
-| Hold the voice button for a second, five times, each time after the assistant has finished | it listens every time |
-| Ask the assistant something at a normal voice, once with *Mic channel*: *Car's own*, once with *Shared* | **which one understands you better?** |
-| With *Car's own*: have the assistant call somebody, and have somebody call you right after a question to it | **do both sides hear each other?** Best tried parked |
-| *Voice channel*: *Car's own*, with a route running | **are the directions heard? Does the volume knob change them while they speak?** |
-| Parked, a route running, *Driver display*, *Head-up display* on, in a car that has one | **is the next turn on the windscreen, and does the driver display stay as it was?** "Calculating..." may be there for a moment |
-| Drive off within two minutes of starting the car, and make the app small | it stays small |
-| Send the log, and say in which order you played radio, USB and Bluetooth | the lines with `[radio]` hold the number of each source. With them the app can offer all of them |
-
-If the app closes or something else goes wrong, set *Car audio* to *Stops*: then the button and all that belongs to it are gone.
-
-**The fourteenth test of Android Auto without a cable.** That part is the same as in 3.8.11 to 3.8.17, and has not been seen working in a car. With a cable, everything else is as in 3.8.12 on the beta list.
-
-**From 3.8.10: *Force Wi-Fi* and *Hotspot address* are always there.** In 3.8.9 both were hidden while the part of the app that meets phones did not run, and nothing said so. The unit starts that part with the car; after a bad start Homebrew turns that off. Now the app's first page says that it does not run, and the app starts it by itself after about 20 seconds, or at once when you tap *Force Wi-Fi*. Started that way it runs as long as the app is open.
-
-**From 3.8.11: Android Auto+ is an audio app again,** in the media place of the home screen, as up to 3.8.8. 3.8.9 and 3.8.10 had it at the bottom, with the other apps. The media place is the radio's own, so the radio and Android Auto+ take turns there.
-
-**Do not install it over 3.8.9 or 3.8.10.** The unit remembers which app was open in each place of the home screen. After such an update it still looks for Android Auto+ among the other apps. At the next start it then waits for an app that never comes: the home screen stands still, and no app of Homebrew opens properly. This happened in a car, the other way round. Remove the old version and restart the unit before installing, as in the table below. If it has happened: open another app from the bottom of the home screen, so that it takes that place, and restart the unit. If that does not help, remove Android Auto+ in Homebrew and restart.
-
-**From 3.8.8: the button *Force Wi-Fi*** on the app's first page, for tests. One tap has it tried now, without waiting and whatever was given up before: the hotspot goes on, and the phone is asked over Bluetooth. The phone has to be in the car's Bluetooth, and not on a cable. If nothing comes of it, the car gets its Wi-Fi back after two minutes.
-
-The rest is as in 3.8.7, which was compared step by step with another developer's program that has done this in their car. What was missing or different:
-
-- **The service is shown to the phone later**, once the car has finished connecting to it: 20 to 30 seconds after the phone came, not 10. Too early, and the car may never get to the phone's internet, which this needs.
-- The unit's number of devices on the hotspot was taken for its band. Both are read rightly now, and the log says whether a phone has really joined.
-- When the car's internet is switched to the phone, the hotspot may go off for a moment. That is no longer taken for somebody turning it off, which had stopped everything for ten minutes.
-- The log has the car's answer to being asked for the phone's internet: it tells whether Bluetooth tethering is the trouble.
-- The service signs off properly when the car is turned off, and clears away what a crash has left in the car's Bluetooth.
-
-| Step | How |
-|---|---|
-| Install over 3.8.9 or 3.8.10 | In Homebrew **remove** Android Auto+ first, **restart the unit**, then install 3.8.18, and restart once more. Removing wipes the app's settings |
-| Install over 3.8.11 to 3.8.17, or 3.8.8 and older | Update it in Homebrew, then restart the unit |
-| **Hotspot address** | **Most phones do not join without it, and no program can read it from the car.** Turn on the car's Wi-Fi hotspot and read its **BSSID**, such as `00:10:02:1A:2B:40`: in a Wi-Fi analyser app on a phone, or on a Windows computer that has joined it, with `netsh wlan show interfaces`. In the app: *Settings*, *Hotspot address*, type it in |
-| **Phone** | Turn on **Bluetooth tethering**, and leave Wi-Fi on. The car uses the phone's mobile data while the hotspot is on |
-| Pair | Remove the car in the phone's Bluetooth settings and pair it again, once |
-| **No cable** | A phone on the cable goes first, and then nothing is done without one |
-| Wait | Stay parked for two minutes. The hotspot goes on and the app opens by itself |
-| To try again | Tap *Force Wi-Fi* on the app's first page, and give it a minute and a half |
-| If it does not connect | The app's first page says why. Then plug the cable in: that must work as ever |
-| Go back | Remove it, restart, and install 3.8.2 |
-
-If you had 3.8.5, look at the internet connection in the car's settings once, and choose there what you had: that build may have changed it for good.
-
-While a phone is connected without a cable, the car is not in any other Wi-Fi network. To send logs over Wi-Fi, turn the phone's Bluetooth off and wait two minutes. *wireless = 0* in `settings.txt` turns all of this off.
-
-The logs are `service.log` and `view.log` in `\HDD3\homebrew\logs\AAProdigy`. No name, password or address is in them. The lines in the order in which they should come:
-
-| Line in `service.log` | Meaning |
-|---|---|
-| `[hotspot] its address is typed in` | good. `is not typed in` instead: see above |
-| `[phone] one is in the car's Bluetooth` | the car has the phone |
-| `[bluetooth] the service is shown to phones: 0` | the phone can find it |
-| `[phone] one has opened the service` | the phone has come. Without this line: pair it anew |
-| `[hotspot] it is on` | the car's hotspot |
-| `[internet] the car has it from a phone, over Bluetooth` | the car can be reached. `none from the phone in 40 s` instead: is Bluetooth tethering on? |
-| `[phone] it is told where the app listens: ...` | with the address on the internet's side, or else the one on the car's own network, which is not likely to work |
-| `[phone] on the hotspot: 0` | it has joined. `-11` or `-3`: check the address |
-| `[app] 1 connections have come to it so far` | **the phone got through to the unit: none has come this far before** |
-| `[phone] Android Auto runs` | all of it worked |
+Whoever has a wireless test (3.8.5 to 3.8.18) removes it and restarts the unit first.
 
 ## What is new in Android Auto+ 3.8.2, and how to try it
 
