@@ -10,14 +10,14 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.8.20 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.20.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
+| Android Auto+ | 3.8.21 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.21.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 | Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
 | Internet Sample | 0.3.0 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/InternetSample-0.3.0.zip) (MIT, with [BearSSL](https://www.bearssl.org/) by Thomas Pornin and others: `THIRD-PARTY.md` in it) |
 | Web Browser | 0.1.0 | 3.2 | aaayd | [Source](sources/WebBrowser-0.1.0.zip) (MIT) |
 
-To go back, choose an older version of Android Auto+ in Homebrew: those from 3.4.8 on are here too. The [sources](sources) go back further.
+To go back, choose an older version of Android Auto+ in Homebrew: those from 3.4.9 on are here too. The [sources](sources) go back further.
 
 ## Web Browser 0.1.0, and how to try it
 
@@ -126,6 +126,25 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 | Standing and driving | *Settings*, *Picture only while the car stands*, *Yes*: the picture should show while standing, go away when you drive off and come back when you stop | Whether the car's messages are right: the log has a line `[car] speed level` for each |
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
+
+## What is new in Android Auto+ 3.8.21, and how to try it
+
+**The car's sound as with the car's own Android Auto.** Not tried in a car: it ran only on a PC. On an IHU 3.0 nothing changes.
+
+The app cannot be the car's source "Android Auto" itself: the car's own program holds that, and runs all the time. What it does now is behave as that program does, as read in it. *Settings, Advanced, Car audio* has a third choice, **Car's own**, and it is on after the update (once; *Stops* is how it was before). *Voice channel* is set to *Car's own* with it, and begins with the app's next start.
+
+| Step | How to try it | Expected |
+|---|---|---|
+| Radio stays | Radio on, open the app, plug in the phone, start nothing | the radio plays on |
+| Phone plays | Press play on the phone or in Android Auto | within a second or so the car changes to the app, the music is heard |
+| Back to the radio | Choose the radio in the car (the media tile, or the *Car audio* button in the app) | the radio plays, the phone's music stops |
+| And back | Open the app's tile again, or the *Phone* button | the phone goes on playing by itself: the app presses play for you |
+| Directions | Radio on, start a route | directions are heard over the radio, with the car's own volume for them. If the car's channel for them is not there, the car changes to the app instead |
+| A call | Take a call while music plays | after it the music goes on |
+
+If the app has no sound at all, or the radio stops by itself: *Car audio: Stops* is the way back, and please send the log. The lines that matter begin with `[radio]`, `[sound]` and `[guide]`.
+
+Else it is 3.8.20 of the [beta list](https://github.com/aaayd/SPAppstore-Repo/tree/beta), which is here under *Versions* too. Whoever has a wireless test (3.8.5 to 3.8.18) removes it and restarts the unit first.
 
 ## Android Auto+ 3.8.20: the same as on the beta list
 
