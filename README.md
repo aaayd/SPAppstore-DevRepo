@@ -10,7 +10,7 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.8.28 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.28.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
+| Android Auto+ | 3.8.29 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.29.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 | Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
@@ -164,16 +164,19 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## What is new in Android Auto+ 3.8.28, and how to try it
+## Android Auto+ 3.8.29: the same as on the beta list, and how to try what is new
 
-**A new first page**, and the pages in the logo's purple instead of blue (3.8.27 had the first draft of it). Not tried in a car: it ran only on a PC. The beta list still has 3.8.26, which is here under *Versions* too.
+This is the very package of the [beta list](https://github.com/aaayd/SPAppstore-Repo/tree/beta), byte for byte. **A new first page**, and the pages in the logo's purple. Not tried in a car: looked at on a PC.
 
 | Step | How to try it | Expected |
 |---|---|---|
-| Open the app, no phone | look at the page | the logo in a grey ring of seven parts, *Connect your phone*, how to connect, *Try again* |
+| Open the app, no phone | look at the page | the logo in a grey ring of seven parts, *Connect your phone*, one line below it, the link *How to connect*, *Try again* |
+| How to connect | tap the link | the instructions in a box, *Close* |
 | Plug the phone in | watch the ring | the parts fill in purple one after the other, the one under way pulses, and its name is above the headline |
 | Connected | wait | the ring turns green, a wave goes out from it once, and Android Auto's picture comes |
-| Back on the page | the arrow on Android Auto's bar | the green ring, smaller, *Android Auto is connected*, the *Sound* switch with *Car audio* and *AA*, *Back to Android Auto*; the next turn and the song below |
+| Back on the page | the arrow on Android Auto's bar | the green ring, *Android Auto is connected*, the phone's name, *Sound* with *Car audio* and *AA*, a green button back |
+| Back to the picture | tap the green ring, or the button | Android Auto's picture |
+| Small view | make the app small while the page shows | the ring on the left, what is going on beside it, and the same switch for the sound |
 | It fails | pull the cable while it connects | the part where it stopped is red |
 
 The *Sound* switch is there when *Car audio* is *Stays on* or *Car's own* and the car has said what it plays.
