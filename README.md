@@ -16,22 +16,25 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
 | Internet Sample | 0.3.0 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/InternetSample-0.3.0.zip) (MIT, with [BearSSL](https://www.bearssl.org/) by Thomas Pornin and others: `THIRD-PARTY.md` in it) |
 | Web Browser | 0.1.0 | 3.2 | aaayd | [Source](sources/WebBrowser-0.1.0.zip) (MIT) |
-| Screen Off | 0.2.1 | 3.0, 3.2 | aaayd | [Source](sources/ScreenOff-0.2.1.zip) (MIT) |
+| Screen Off | 1.0.0 | 3.0, 3.2 | aaayd | [Source](sources/ScreenOff-1.0.0.zip) (MIT) |
 
 To go back, choose an older version of Android Auto+ in Homebrew: those from 3.4.10 on are here too. The [sources](sources) go back further.
 
-## Screen Off 0.2.1, and how to try it
+## Screen Off 1.0.0, and how to try it
 
 Turns the **backlight** of the centre screen off, not just the picture: the car's own "screen off" leaves the light on behind a black picture. A tap on the screen or the home button turns it on again, as bright as it was.
 
 ![Screen Off in full screen and on the home screen](docs/screen-off.png)
 
-**Off and on work in one car with an IHU 3.2** (0.1.1). What is new since 0.2.0 has only run on a PC against stand-ins, and no version has been in a car with an IHU 3.0:
+**Off and on work in one car with an IHU 3.2** (0.1.1). The same package is on the main list as 1.0.0, with [a page of its own](pages/0x000000E1/README.md). What is new since 0.1.1 has only run on a PC against stand-ins, and no version has been in a car with an IHU 3.0:
 
 | New | What it does |
 |---|---|
 | A fade | the picture fades to black and the light goes down with it in about 0.7 seconds; up again in a quarter of a second |
 | *On for camera and sensors* (on as shipped) | while the screen is off, it comes on for the parking camera, the parking sensors, a pop-up or a call of the car's own |
+| *Off again when that is over* (off as shipped, under the switch above) | when the screen came on for the car, it goes off again once the camera is done or the car says that nothing covers the screen. Nothing tells when the parking sensors alone are done |
+| A tap anywhere | the display's own sign for a touch is watched, so a tap turns the screen on whatever is shown, also outside the app |
+| The brightness dial | turned while the screen is off, it no longer turns the screen on; the new brightness is used when it comes back |
 | *Follow the car's own screen off* (off as shipped) | holding the home button turns the light off too. A small program does that in the background. **Not on an IHU 3.0**, where the car gives no sign of its own screen off: the switch is greyed there |
 | *Start with the car* (off as shipped) | the unit starts that background program by itself. Only together with the switch above |
 
