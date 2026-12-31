@@ -307,18 +307,29 @@
     {
       "id": "0x000000E1",
       "name": "Screen Off",
-      "version": "0.2.0",
-      "versionCode": 3,
+      "version": "0.2.1",
+      "versionCode": 4,
       "summary": "Turns the backlight of the centre screen off, with a fade; a tap or the home button turns it on. Can follow the car's own screen off (IHU 3.2). TEST BUILD: the new parts were not yet in a car.",
       "author": "aaayd",
-      "url": "packages/0x000000E1-0.2.0.zip",
-      "size": 78267,
-      "sha256": "266828bf55b314c2d4a33dc75825c77c2d1abfa3e57fa1869982031370d51ce8",
+      "url": "packages/0x000000E1-0.2.1.zip",
+      "size": 78755,
+      "sha256": "78e39cce56c41f5c09d0d3fe3379355c18e47bfb825d23eab14406115682e060",
       "ihu": [
         "3.0",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.2.0",
+          "versionCode": 3,
+          "url": "packages/0x000000E1-0.2.0.zip",
+          "size": 78267,
+          "sha256": "266828bf55b314c2d4a33dc75825c77c2d1abfa3e57fa1869982031370d51ce8",
+          "ihu": [
+            "3.0",
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.1",
           "versionCode": 2,

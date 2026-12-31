@@ -16,17 +16,17 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
 | Internet Sample | 0.3.0 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/InternetSample-0.3.0.zip) (MIT, with [BearSSL](https://www.bearssl.org/) by Thomas Pornin and others: `THIRD-PARTY.md` in it) |
 | Web Browser | 0.1.0 | 3.2 | aaayd | [Source](sources/WebBrowser-0.1.0.zip) (MIT) |
-| Screen Off | 0.2.0 | 3.0, 3.2 | aaayd | [Source](sources/ScreenOff-0.2.0.zip) (MIT) |
+| Screen Off | 0.2.1 | 3.0, 3.2 | aaayd | [Source](sources/ScreenOff-0.2.1.zip) (MIT) |
 
 To go back, choose an older version of Android Auto+ in Homebrew: those from 3.4.10 on are here too. The [sources](sources) go back further.
 
-## Screen Off 0.2.0, and how to try it
+## Screen Off 0.2.1, and how to try it
 
 Turns the **backlight** of the centre screen off, not just the picture: the car's own "screen off" leaves the light on behind a black picture. A tap on the screen or the home button turns it on again, as bright as it was.
 
 ![Screen Off in full screen and on the home screen](docs/screen-off.png)
 
-**Off and on work in one car with an IHU 3.2** (0.1.1). What is new in 0.2.0 has only run on a PC against stand-ins, and no version has been in a car with an IHU 3.0:
+**Off and on work in one car with an IHU 3.2** (0.1.1). What is new since 0.2.0 has only run on a PC against stand-ins, and no version has been in a car with an IHU 3.0:
 
 | New | What it does |
 |---|---|
@@ -44,6 +44,8 @@ Park for the first try:
 | Camera, sensors | Off, then choose reverse, or drive up to something | on again by itself |
 | Follow (IHU 3.2) | Switch *Follow the car's own screen off* on, leave the app, hold the home button | the car's own screen off, and a moment later the light goes out. A tap brings both back |
 | Start with the car | Switch it on, restart the unit, do not open the app, hold the home button | as above, from about a minute after the start |
+
+**A car without CarPlay:** the car tells about its own screen off through its CarPlay program, which probably runs in every car, with CarPlay or not; no such car was looked at. If it does not run, *Follow the car's own screen off* does nothing, and from 0.2.1 the app says so. The button, tap, home button and the first switch do not need it.
 
 Starting with the car is only ever switched on by its switch. It is switched off by that switch, by **Homebrew's recovery stick** (a USB stick with a file whose name begins with `homebrew_recovery`; Homebrew does it for every app it installed, and Screen Off's own programs look for the same stick), and by itself if the unit went down within a minute of its last start. The app can be uninstalled at any time: the background program does not run from the app's folder, and ends when the app is gone.
 
