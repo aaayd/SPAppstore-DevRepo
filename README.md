@@ -10,14 +10,14 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.8.21 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.21.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
+| Android Auto+ | 3.8.22 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.22.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 | Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
 | Internet Sample | 0.3.0 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/InternetSample-0.3.0.zip) (MIT, with [BearSSL](https://www.bearssl.org/) by Thomas Pornin and others: `THIRD-PARTY.md` in it) |
 | Web Browser | 0.1.0 | 3.2 | aaayd | [Source](sources/WebBrowser-0.1.0.zip) (MIT) |
 
-To go back, choose an older version of Android Auto+ in Homebrew: those from 3.4.9 on are here too. The [sources](sources) go back further.
+To go back, choose an older version of Android Auto+ in Homebrew: those from 3.4.10 on are here too. The [sources](sources) go back further.
 
 ## Web Browser 0.1.0, and how to try it
 
@@ -126,6 +126,21 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 | Standing and driving | *Settings*, *Picture only while the car stands*, *Yes*: the picture should show while standing, go away when you drive off and come back when you stop | Whether the car's messages are right: the log has a line `[car] speed level` for each |
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
+
+## Android Auto+ 3.8.22: the same as on the beta list, and how to try what is new
+
+This is the very package of the [beta list](https://github.com/aaayd/SPAppstore-Repo/tree/beta), byte for byte. Not tried in a car. New beside 3.8.21:
+
+| Step | How to try it | Expected |
+|---|---|---|
+| Warning | Bluetooth off on the phone, plug it in, wait half a minute | a strip above the picture: the phone is not connected to the car's Bluetooth, calls will not go through the car. The picture is a little smaller below it |
+| Small view | make the app small | the strip is there too |
+| OK | tap *OK* | it goes; plug the phone in again and it comes again |
+| For good | tap *Don't show again* | never again, until *Settings, Advanced, Call warning: On* |
+| By itself | Bluetooth on, let the phone connect to the car | within half a minute the strip goes |
+| Settings button | full screen | a small round button at the top right of the picture opens the app's pages |
+
+If the warning comes although the phone is in the car's Bluetooth, or never comes: please send the log, the lines with `[calls]` and `[view]`.
 
 ## What is new in Android Auto+ 3.8.21, and how to try it
 
