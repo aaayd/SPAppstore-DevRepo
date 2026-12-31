@@ -16,34 +16,41 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
 | Internet Sample | 0.3.0 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/InternetSample-0.3.0.zip) (MIT, with [BearSSL](https://www.bearssl.org/) by Thomas Pornin and others: `THIRD-PARTY.md` in it) |
 | Web Browser | 0.1.0 | 3.2 | aaayd | [Source](sources/WebBrowser-0.1.0.zip) (MIT) |
-| Screen Off | 0.1.1 | 3.2 | aaayd | [Source](sources/ScreenOff-0.1.1.zip) (MIT) |
+| Screen Off | 0.2.0 | 3.0, 3.2 | aaayd | [Source](sources/ScreenOff-0.2.0.zip) (MIT) |
 
 To go back, choose an older version of Android Auto+ in Homebrew: those from 3.4.10 on are here too. The [sources](sources) go back further.
 
-## Screen Off 0.1.1, and how to try it
+## Screen Off 0.2.0, and how to try it
 
 Turns the **backlight** of the centre screen off, not just the picture: the car's own "screen off" leaves the light on behind a black picture. A tap on the screen or the home button turns it on again, as bright as it was.
 
 ![Screen Off in full screen and on the home screen](docs/screen-off.png)
 
-0.1.1 only has a new page, shown above; what it does is as in 0.1.0.
+**Off and on work in one car with an IHU 3.2** (0.1.1). What is new in 0.2.0 has only run on a PC against stand-ins, and no version has been in a car with an IHU 3.0:
 
-**It has not been in a car.** The switch was read from the firmware of the IHU 3.0 and 3.2: the head unit sends the display a brightness from 0 to 1023, and the car's own home screen program sets 0 itself for a moment at a warm start. Whether the light is really out at 0, or only as dim as it gets, is what this build is to find out. It is listed for the IHU 3.2 only until one has run it.
+| New | What it does |
+|---|---|
+| A fade | the picture fades to black and the light goes down with it in about 0.7 seconds; up again in a quarter of a second |
+| *On for camera and sensors* (on as shipped) | while the screen is off, it comes on for the parking camera, the parking sensors, a pop-up or a call of the car's own |
+| *Follow the car's own screen off* (off as shipped) | holding the home button turns the light off too. A small program does that in the background. **Not on an IHU 3.0**, where the car gives no sign of its own screen off: the switch is greyed there |
+| *Start with the car* (off as shipped) | the unit starts that background program by itself. Only together with the switch above |
 
 Park for the first try:
 
 | Step | How to try it | Expected |
 |---|---|---|
-| Off | Open the app, tap *Turn the screen off* | the app goes to full screen, then the screen is dark. Is the light out, or is it a dark grey? |
-| Tap | Tap the screen anywhere | on again, as bright as before |
-| Home button | Off again, then press the home button | on again, and the home screen |
-| Camera | Off again, then choose reverse | on again by itself, with the camera's picture. Not seen on an IHU 3.2 yet: if it stays dark, tap |
+| Fade | Open the app, tap the round button | full screen, then a soft fade to dark. Even, or in jumps? |
+| Tap, home button | Tap the screen; off again, press the home button | on again each time |
+| Camera, sensors | Off, then choose reverse, or drive up to something | on again by itself |
+| Follow (IHU 3.2) | Switch *Follow the car's own screen off* on, leave the app, hold the home button | the car's own screen off, and a moment later the light goes out. A tap brings both back |
+| Start with the car | Switch it on, restart the unit, do not open the app, hold the home button | as above, from about a minute after the start |
 
-What it cannot do: a pop-up (an incoming call, a warning) does not turn the screen on, because nothing tells an app about it. And the display has the brightness it had when it was turned off until the unit is restarted; whether it still dims by itself for day and night after that is not known.
+Starting with the car is only ever switched on by its switch. It is switched off by that switch, by **Homebrew's recovery stick** (a USB stick with a file whose name begins with `homebrew_recovery`; Homebrew does it for every app it installed, and Screen Off's own programs look for the same stick), and by itself if the unit went down within a minute of its last start. The app can be uninstalled at any time: the background program does not run from the app's folder, and ends when the app is gone.
 
-If the screen ever stays dark: tap it, press the home button, or restart the unit (hold the home button until it restarts, about 20 seconds). The app puts the light back when it is closed, when it crashes and when it is ended from outside, and checks once more at its next start.
+If the screen ever stays dark: tap it, press the home button, or restart the unit (hold the home button until it restarts, about 20 seconds). If the car says something that the app does not hear, the light stays as it was: hold the home button and tap once more.
 
-The log is in the folder all Homebrew apps share, `\HDD3\homebrew\logs\ScreenOff`, which Remote Logger sends. The lines that matter most: `[screen] the display's driver is open`, `[screen] off: brightness 0 is set`, `the display reports ...: brightness N` a second later, and `[screen] on again (...)` with the reason.
+The logs are in the folder all Homebrew apps share, `\HDD3\homebrew\logs\ScreenOff`, which Remote Logger sends: `view.log` (the app), `watch.log` (the background program), `boot.log` (what the unit started). The lines that matter most: `[words] the car tells DIPO: screen status N`, `[screen] off: brightness 0 is set`, `[screen] on again (...)` with the reason.
+
 ## Web Browser 0.1.0, and how to try it
 
 A proof of concept: a small browser on the web engine that the car already has (WebKit of Qt 5.1, from 2013). It has a start page, an address and search field, a keyboard, zoom and full screen.
