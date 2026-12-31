@@ -10,7 +10,7 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.8.22 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.22.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
+| Android Auto+ | 3.8.23 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.23.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 | Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
@@ -148,7 +148,7 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## Android Auto+ 3.8.22: the same as on the beta list, and how to try what is new
+## Android Auto+ 3.8.23: the same as on the beta list, and how to try what is new
 
 This is the very package of the [beta list](https://github.com/aaayd/SPAppstore-Repo/tree/beta), byte for byte. Not tried in a car. New beside 3.8.21:
 
@@ -159,7 +159,7 @@ This is the very package of the [beta list](https://github.com/aaayd/SPAppstore-
 | OK | tap *OK* | it goes; plug the phone in again and it comes again |
 | For good | tap *Don't show again* | never again, until *Settings, Advanced, Call warning: On* |
 | By itself | Bluetooth on, let the phone connect to the car | within half a minute the strip goes |
-| Settings button | full screen | a small round button at the top right of the picture opens the app's pages |
+| The arrow | full screen, look at Android Auto's own bar | the arrow that leads out of Android Auto to the app's pages is there again, as up to 3.4. The round button of 3.8.22 is gone. Not there, or the phone connects worse: please send the log; `protocol_plain = 1` in `settings.txt` is the way back |
 
 If the warning comes although the phone is in the car's Bluetooth, or never comes: please send the log, the lines with `[calls]` and `[view]`.
 
