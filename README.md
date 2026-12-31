@@ -10,7 +10,7 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.8.23 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.23.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
+| Android Auto+ | 3.8.24 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.24.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 | Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
@@ -152,12 +152,13 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## Android Auto+ 3.8.23: the same as on the beta list, and how to try what is new
+## Android Auto+ 3.8.24: the same as on the beta list, and how to try what is new
 
 This is the very package of the [beta list](https://github.com/aaayd/SPAppstore-Repo/tree/beta), byte for byte. Not tried in a car. New beside 3.8.21:
 
 | Step | How to try it | Expected |
 |---|---|---|
+| Voice | ask the assistant something; drive with Waze | both are heard again, with the music's volume. 3.8.21 to 3.8.23 had set *Voice channel: Car's own*, which was silent in the car; it is set back once |
 | Warning | Bluetooth off on the phone, plug it in, wait half a minute | a strip above the picture: the phone is not connected to the car's Bluetooth, calls will not go through the car. The picture is a little smaller below it |
 | Small view | make the app small | the strip is there too |
 | OK | tap *OK* | it goes; plug the phone in again and it comes again |
@@ -171,7 +172,7 @@ If the warning comes although the phone is in the car's Bluetooth, or never come
 
 **The car's sound as with the car's own Android Auto.** Not tried in a car: it ran only on a PC. On an IHU 3.0 nothing changes.
 
-The app cannot be the car's source "Android Auto" itself: the car's own program holds that, and runs all the time. What it does now is behave as that program does, as read in it. *Settings, Advanced, Car audio* has a third choice, **Car's own**, and it is on after the update (once; *Stops* is how it was before). *Voice channel* is set to *Car's own* with it, and begins with the app's next start.
+The app cannot be the car's source "Android Auto" itself: the car's own program holds that, and runs all the time. What it does now is behave as that program does, as read in it. *Settings, Advanced, Car audio* has a third choice, **Car's own**, and it is on after the update (once; *Stops* is how it was before).
 
 | Step | How to try it | Expected |
 |---|---|---|
@@ -179,7 +180,7 @@ The app cannot be the car's source "Android Auto" itself: the car's own program 
 | Phone plays | Press play on the phone or in Android Auto | within a second or so the car changes to the app, the music is heard |
 | Back to the radio | Choose the radio in the car (the media tile, or the *Car audio* button in the app) | the radio plays, the phone's music stops |
 | And back | Open the app's tile again, or the *Phone* button | the phone goes on playing by itself: the app presses play for you |
-| Directions | Radio on, start a route | directions are heard over the radio, with the car's own volume for them. If the car's channel for them is not there, the car changes to the app instead |
+| Directions | Radio on, start a route | the car changes to the app for the direction, so that it is heard |
 | A call | Take a call while music plays | after it the music goes on |
 
 If the app has no sound at all, or the radio stops by itself: *Car audio: Stops* is the way back, and please send the log. The lines that matter begin with `[radio]`, `[sound]` and `[guide]`.
