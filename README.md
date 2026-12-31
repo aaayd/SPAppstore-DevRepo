@@ -16,13 +16,17 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
 | Internet Sample | 0.3.0 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/InternetSample-0.3.0.zip) (MIT, with [BearSSL](https://www.bearssl.org/) by Thomas Pornin and others: `THIRD-PARTY.md` in it) |
 | Web Browser | 0.1.0 | 3.2 | aaayd | [Source](sources/WebBrowser-0.1.0.zip) (MIT) |
-| Screen Off | 0.1.0 | 3.2 | aaayd | [Source](sources/ScreenOff-0.1.0.zip) (MIT) |
+| Screen Off | 0.1.1 | 3.2 | aaayd | [Source](sources/ScreenOff-0.1.1.zip) (MIT) |
 
 To go back, choose an older version of Android Auto+ in Homebrew: those from 3.4.10 on are here too. The [sources](sources) go back further.
 
-## Screen Off 0.1.0, and how to try it
+## Screen Off 0.1.1, and how to try it
 
 Turns the **backlight** of the centre screen off, not just the picture: the car's own "screen off" leaves the light on behind a black picture. A tap on the screen or the home button turns it on again, as bright as it was.
+
+![Screen Off in full screen and on the home screen](docs/screen-off.png)
+
+0.1.1 only has a new page, shown above; what it does is as in 0.1.0.
 
 **It has not been in a car.** The switch was read from the firmware of the IHU 3.0 and 3.2: the head unit sends the display a brightness from 0 to 1023, and the car's own home screen program sets 0 itself for a moment at a warm start. Whether the light is really out at 0, or only as dim as it gets, is what this build is to find out. It is listed for the IHU 3.2 only until one has run it.
 
