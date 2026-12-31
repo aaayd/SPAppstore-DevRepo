@@ -10,7 +10,7 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.8.25 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.25.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
+| Android Auto+ | 3.8.26 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.26.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 | Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
@@ -164,12 +164,15 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## Android Auto+ 3.8.25: the same as on the beta list, and how to try what is new
+## Android Auto+ 3.8.26: the same as on the beta list, and how to try what is new
 
 This is the very package of the [beta list](https://github.com/aaayd/SPAppstore-Repo/tree/beta), byte for byte. Not tried in a car. New beside 3.8.21:
 
 | Step | How to try it | Expected |
 |---|---|---|
+| The button | small view, look at the third button | the radio's sign while the radio plays, the phone's while the phone plays. A tap changes to the other |
+| The radio stays | choose the radio, touch nothing for a minute | it plays on. Before 3.8.26 the phone took the sound back after a few seconds |
+| Alerts over the radio, without asking | radio on, let Waze speak or use the voice button | it is heard, and the radio goes on about three seconds after it |
 | Music at once | *Car audio: Car's own*, radio on, press play on the phone | the car changes to the app and the music is heard within a second or two, at the first try. Before 3.8.25 the radio fell silent and nothing came until a second tap |
 | Alerts over the radio | radio on, let Waze speak or ask the assistant | it is heard, and after it the radio goes on by itself |
 | Voice | ask the assistant something; drive with Waze | both are heard again, with the music's volume. 3.8.21 to 3.8.23 had set *Voice channel: Car's own*, which was silent in the car; it is set back once |
