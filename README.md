@@ -10,7 +10,7 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.8.32 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.32.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
+| Android Auto+ | 3.8.33 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/AndroidAutoPlus-3.8.33.zip) ([GPL 3.0](licenses/androidautoplus.txt)) |
 | Player for Plex (unofficial Plex client) | 0.1.3-beta | 3.2 | aaayd | [Source](sources/PlayerForPlex-0.1.3-beta.zip) (GPL 3.0, [parts by others](licenses/playerforplex.md)) |
 | Notify App | 0.4.0-beta | 3.0, 3.2 | aaayd | [Source](sources/NotifyApp-0.4.0-beta.zip) (PolyForm Noncommercial 1.0.0) |
 | Display Sample | 1.0.1 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/DisplaySample-1.0.1.zip) (MIT, the part that drives the display GPL 3.0) |
@@ -179,12 +179,15 @@ Its films have not been seen in a car yet. Try it parked, in this order; each st
 
 Its log is at `\HDD3\homebrew\logs\SensusPlex\app.log`. No titles, names, addresses or logins are in it. The login is kept unencrypted on the unit; *Log out* deletes it there.
 
-## Android Auto+ 3.8.32: the same as on the beta list, and how to try what is new
+## Android Auto+ 3.8.33: the same as on the beta list, and how to try what is new
 
 This is the very package of the [beta list](https://github.com/aaayd/SPAppstore-Repo/tree/beta), byte for byte. **A new first page**, and the pages in the logo's purple. Not tried in a car: looked at on a PC.
 
 | Step | How to try it | Expected |
 |---|---|---|
+| Android Auto as before | connect the phone as ever | everything as in 3.8.32. *How to connect* on the first page has a new choice, *Android Auto* or *CarLife*; leave it on *Android Auto* |
+| Voice button | with the phone connected, hold the steering wheel's voice button | the phone listens, as before |
+| CarLife (only with a phone that has it) | first page, *How to connect*, choose *CarLife*; car and phone in the same Wi-Fi, start the wireless connection in CarWith or CarLife+ | the phone's picture with touch and sound. Tried by its author on a 3.2 only |
 | Car start after Android Auto | play music from the phone, shut the car off and lock it, start it again a while later | no radio: silence until the phone is connected, then the phone's music. The *Car audio / AA* switch shows AA |
 | Car start after the radio | choose the radio, shut the car off, start it again | the radio plays, as before |
 | Turn by turn: App | *Settings, Driver display, Turn by turn: App* (as it comes), reconnect the phone, start a route | the navigation app's own turn card is in the live map on the driver display. Please say whether it was there in 3.8.30 too |
