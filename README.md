@@ -17,23 +17,23 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 | Internet Sample | 0.3.0 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/InternetSample-0.3.0.zip) (MIT, with [BearSSL](https://www.bearssl.org/) by Thomas Pornin and others: `THIRD-PARTY.md` in it) |
 | Web Browser | 0.1.0 | 3.2 | aaayd | [Source](sources/WebBrowser-0.1.0.zip) (MIT) |
 | Screen Off | 1.0.0 | 3.0, 3.2 | aaayd | [Source](sources/ScreenOff-1.0.0.zip) (MIT) |
-| Themes | 0.2.0-beta | 3.2 | aaayd | [Source](sources/Themes-0.2.0-beta.zip) (MIT) |
+| Themes | 0.3.0-beta | 3.2 | aaayd | [Source](sources/Themes-0.3.0-beta.zip) (MIT) |
 
 To go back, choose an older version of Android Auto+ in Homebrew: those from 3.4.10 on are here too. The [sources](sources) go back further.
 
-## Themes 0.2.0-beta, and how to try it
+## Themes 0.3.0-beta, and how to try it
 
 A trial for setting **the theme of the driver display and the theme of the centre screen apart from each other**. The car's own menu always sets both at once.
 
-**Not in a car yet, and it may do nothing you can see.** The unit keeps the two themes as two stored values, and the app stores one of them through the unit's own setter, nothing else. Whether the home screen and the driver display follow a stored value at once, after a restart of the unit, or not at all is what this trial is to show. Listed for the IHU 3.2, in whose firmware this was read.
+Two sections, **DIM theme** (the driver display) and **IHU theme** (the centre screen), each with Default, Chrome Rings, Performance, Minimalistic and Polestar. The lit one is what the unit has stored now.
 
-Two sections, **DIM theme** (the driver display) and **IHU theme** (the centre screen), each with Default, Chrome Rings, Performance and Minimalistic. The lit one is what the unit has stored now.
+**Not in a car yet, and it may well do nothing you can see.** The app stores the theme's number through the unit's own setter, nothing else. Read in the firmware of the IHU 3.2: the car's menu does more than that, it keeps the theme in the home screen program's own settings and sends the driver display a message of its own. So it is not expected that a display follows the stored value; the car has to show it. What a driver display does with the Polestar theme in a car that is not built as a Polestar is not known either.
 
-1. Open the app once. Then pick each of the four themes once in the car's own menu. The driver display counts its themes in its own way, and the app learns that from what the car's menu sets: until a theme has been picked there, it is greyed in the DIM section.
+1. Open the app and note what is lit in each section, and which theme the car really shows on each display.
 2. Tap another theme in the IHU section. If the centre screen does not change, lock the car, wait five minutes, start it and look again.
 3. The same in the DIM section, for the driver display.
 
-To undo, pick a theme in the car's own menu: it sets both again. The log is at `\HDD3\homebrew\logs\Themes\view.log`: it has what was learned, what was stored, and every later change by the unit with its time.
+To undo, pick a theme in the car's own menu: it sets both again. The log is at `\HDD3\homebrew\logs\Themes\view.log`: it has what was stored, and every later change by the unit with its time.
 
 ## Screen Off 1.0.0, and how to try it
 

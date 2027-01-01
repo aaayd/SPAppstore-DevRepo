@@ -370,17 +370,27 @@
     {
       "id": "0x000000E2",
       "name": "Themes",
-      "version": "0.2.0-beta",
-      "versionCode": 2,
-      "summary": "A trial: sets the theme of the driver display (DIM) and of the centre screen (IHU) apart from each other, by name. Not in a car yet: the displays may not follow.",
+      "version": "0.3.0-beta",
+      "versionCode": 3,
+      "summary": "A trial: a theme for the driver display (DIM) and one for the centre screen (IHU), each by name, Polestar among them. Not in a car yet: the displays may not follow.",
       "author": "aaayd",
-      "url": "packages/0x000000E2-0.2.0-beta.zip",
-      "size": 30895,
-      "sha256": "94e3692b8770f1cfc612f5ee9f22e6afb5851ffabf14cfa70c88b53be0c39bd8",
+      "url": "packages/0x000000E2-0.3.0-beta.zip",
+      "size": 29968,
+      "sha256": "6b0f64789b0c4fbfaed630c51467c607d3a31c51c6724e79af6d4aab14ddb11d",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.2.0-beta",
+          "versionCode": 2,
+          "url": "packages/0x000000E2-0.2.0-beta.zip",
+          "size": 30895,
+          "sha256": "94e3692b8770f1cfc612f5ee9f22e6afb5851ffabf14cfa70c88b53be0c39bd8",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.0-beta",
           "versionCode": 1,
