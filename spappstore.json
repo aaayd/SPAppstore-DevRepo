@@ -368,6 +368,20 @@
       "changes": "pages/0x000000E1/CHANGELOG.md"
     },
     {
+      "id": "0x000000E2",
+      "name": "Themes",
+      "version": "0.1.0-beta",
+      "versionCode": 1,
+      "summary": "A trial: stores the theme of the driver display and the theme of the centre screen apart from each other. Not in a car yet; whether the displays follow the stored value is what the trial is to show.",
+      "author": "aaayd",
+      "url": "packages/0x000000E2-0.1.0-beta.zip",
+      "size": 29410,
+      "sha256": "84ef8fcbe447c3b470a84fae817c2943adf407af656cebbacd9f2a564ce5c874",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
       "id": "0x000000DF",
       "name": "Web Browser",
       "version": "0.1.0",
