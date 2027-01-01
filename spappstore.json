@@ -372,7 +372,7 @@
       "name": "Themes",
       "version": "0.2.0-beta",
       "versionCode": 2,
-      "summary": "A trial: sets the theme of the driver display (DIM) and the theme of the centre screen (IHU) apart from each other, by name. Not in a car yet; whether the displays follow the stored value is what the trial is to show.",
+      "summary": "A trial: sets the theme of the driver display (DIM) and of the centre screen (IHU) apart from each other, by name. Not in a car yet: the displays may not follow.",
       "author": "aaayd",
       "url": "packages/0x000000E2-0.2.0-beta.zip",
       "size": 30895,
