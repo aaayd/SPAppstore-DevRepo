@@ -1,6 +1,6 @@
 # SPAppstore dev
 
-Test builds of [Android Auto+](https://github.com/aaayd/SensusAndroidAutoPlus), Player for Plex, Notify App, Display Sample, Internet Sample, Web Browser, Screen Off and Themes, for [Homebrew](https://github.com/aaayd/SPAppstore), the app installer for Volvo Sensus head units.
+Test builds of [Android Auto+](https://github.com/aaayd/SensusAndroidAutoPlus), Player for Plex, Notify App, Display Sample, Internet Sample, Web Browser and Screen Off, for [Homebrew](https://github.com/aaayd/SPAppstore), the app installer for Volvo Sensus head units.
 Released versions are in [SPAppstore-Repo](https://github.com/aaayd/SPAppstore-Repo), which Homebrew starts with.
 
 > [!CAUTION]
@@ -17,21 +17,8 @@ To add it: open **Homebrew**, then **Repositories**, **Add repository**, and typ
 | Internet Sample | 0.3.0 | 3.0, 3.1, 3.2 | aaayd | [Source](sources/InternetSample-0.3.0.zip) (MIT, with [BearSSL](https://www.bearssl.org/) by Thomas Pornin and others: `THIRD-PARTY.md` in it) |
 | Web Browser | 0.1.0 | 3.2 | aaayd | [Source](sources/WebBrowser-0.1.0.zip) (MIT) |
 | Screen Off | 1.0.0 | 3.0, 3.2 | aaayd | [Source](sources/ScreenOff-1.0.0.zip) (MIT) |
-| Themes | 0.4.0-beta | 3.2 | aaayd | [Source](sources/Themes-0.4.0-beta.zip) (MIT) |
 
 To go back, choose an older version of Android Auto+ in Homebrew: those from 3.4.10 on are here too. The [sources](sources) go back further.
-
-## Themes 0.4.0-beta, and how to try it
-
-Sets **the theme of the driver display (DIM) and the theme of the centre screen (IHU) apart from each other.** The car's own menu always sets both at once. Two sections, each with Default, Chrome Rings, Performance, Minimalistic and Polestar; the lit one is what the unit has stored.
-
-Earlier builds only wrote the stored value and nothing changed, because the displays do not read it live. This build, after writing, asks the unit to re-apply the current driver profile through IPILib (`IPI_VF::NotifyUserProfileId`, the same channel the Android Auto app uses) - which is when VehicleFunction re-reads and re-applies the stored themes. The profile is not switched; only the two themes should move. **Experimental, not yet confirmed in a car.**
-
-1. Open the app. Pick a theme in the **IHU** section, then one in the **DIM** section. Each tap stores it and asks the unit to re-apply.
-2. Watch both displays. If nothing moves, tap **Re-apply now**. If still nothing, the log will say what each call returned.
-3. To undo, pick a theme in the car's own menu: it sets both again.
-
-The log is at `\HDD3\homebrew\logs\Themes\view.log`: it has the profile id, what was stored, each `NotifyUserProfileId(...)` result, and every later change by the unit.
 
 ## Screen Off 1.0.0, and how to try it
 

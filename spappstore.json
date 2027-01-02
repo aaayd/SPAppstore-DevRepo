@@ -368,52 +368,6 @@
       "changes": "pages/0x000000E1/CHANGELOG.md"
     },
     {
-      "id": "0x000000E2",
-      "name": "Themes",
-      "version": "0.4.0-beta",
-      "versionCode": 4,
-      "summary": "Sets the driver display (DIM) and centre screen (IHU) theme apart, then asks the unit to re-apply so the change reaches the displays. Experimental, car test open.",
-      "author": "aaayd",
-      "url": "packages/0x000000E2-0.4.0-beta.zip",
-      "size": 32349,
-      "sha256": "0445834fa821e6735d0d42de125f59988e408ab22db1bd188fb09d5cb9d07fcc",
-      "ihu": [
-        "3.2"
-      ],
-      "versions": [
-        {
-          "version": "0.3.0-beta",
-          "versionCode": 3,
-          "url": "packages/0x000000E2-0.3.0-beta.zip",
-          "size": 29968,
-          "sha256": "6b0f64789b0c4fbfaed630c51467c607d3a31c51c6724e79af6d4aab14ddb11d",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.2.0-beta",
-          "versionCode": 2,
-          "url": "packages/0x000000E2-0.2.0-beta.zip",
-          "size": 30895,
-          "sha256": "94e3692b8770f1cfc612f5ee9f22e6afb5851ffabf14cfa70c88b53be0c39bd8",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.1.0-beta",
-          "versionCode": 1,
-          "url": "packages/0x000000E2-0.1.0-beta.zip",
-          "size": 29410,
-          "sha256": "84ef8fcbe447c3b470a84fae817c2943adf407af656cebbacd9f2a564ce5c874",
-          "ihu": [
-            "3.2"
-          ]
-        }
-      ]
-    },
-    {
       "id": "0x000000DF",
       "name": "Web Browser",
       "version": "0.1.0",
